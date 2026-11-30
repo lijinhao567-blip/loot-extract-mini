@@ -1,0 +1,321 @@
+Add-Type -AssemblyName System.Drawing
+
+$ErrorActionPreference = "Stop"
+
+$originX = 40.0
+$originY = 1600.0
+$canvasWidth = 2200
+$canvasHeight = 1760
+$outDir = Join-Path (Get-Location) "assets\maps\huanghe_modular"
+$materialPath = Join-Path $outDir "huanghe_muddy_corridor_ai_material_plate_v1.png"
+
+if (-not (Test-Path -LiteralPath $materialPath)) {
+	throw "Missing material plate: $materialPath"
+}
+
+function New-Color([int]$a, [int]$r, [int]$g, [int]$b) {
+	return [System.Drawing.Color]::FromArgb($a, $r, $g, $b)
+}
+
+function New-Brush([int]$a, [int]$r, [int]$g, [int]$b) {
+	return [System.Drawing.SolidBrush]::new((New-Color $a $r $g $b))
+}
+
+function New-Pen([int]$a, [int]$r, [int]$g, [int]$b, [float]$width) {
+	$pen = [System.Drawing.Pen]::new((New-Color $a $r $g $b), $width)
+	$pen.Alignment = [System.Drawing.Drawing2D.PenAlignment]::Center
+	return $pen
+}
+
+function World-Rect([float]$x, [float]$y, [float]$w, [float]$h) {
+	return [System.Drawing.RectangleF]::new($x - $originX, $y - $originY, $w, $h)
+}
+
+function New-CropBitmap([System.Drawing.Bitmap]$source, [int]$x, [int]$y, [int]$w, [int]$h) {
+	$crop = [System.Drawing.Bitmap]::new($w, $h, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
+	$g = [System.Drawing.Graphics]::FromImage($crop)
+	$g.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+	$g.DrawImage($source, [System.Drawing.Rectangle]::new(0, 0, $w, $h), $x, $y, $w, $h, [System.Drawing.GraphicsUnit]::Pixel)
+	$g.Dispose()
+	return $crop
+}
+
+function Draw-ImageAlpha([System.Drawing.Graphics]$g, [System.Drawing.Image]$image, [System.Drawing.RectangleF]$dest, [float]$alpha) {
+	$matrix = [System.Drawing.Imaging.ColorMatrix]::new()
+	$matrix.Matrix00 = 1.0
+	$matrix.Matrix11 = 1.0
+	$matrix.Matrix22 = 1.0
+	$matrix.Matrix33 = $alpha
+	$matrix.Matrix44 = 1.0
+	$attributes = [System.Drawing.Imaging.ImageAttributes]::new()
+	$attributes.SetColorMatrix($matrix, [System.Drawing.Imaging.ColorMatrixFlag]::Default, [System.Drawing.Imaging.ColorAdjustType]::Bitmap)
+	$g.DrawImage($image, [System.Drawing.Rectangle]::new([int]$dest.X, [int]$dest.Y, [int]$dest.Width, [int]$dest.Height), 0, 0, $image.Width, $image.Height, [System.Drawing.GraphicsUnit]::Pixel, $attributes)
+	$attributes.Dispose()
+}
+
+function Fill-TextureRect([System.Drawing.Graphics]$g, [System.Drawing.RectangleF]$rect, [System.Drawing.Bitmap]$texture) {
+	$brush = [System.Drawing.TextureBrush]::new($texture, [System.Drawing.Drawing2D.WrapMode]::Tile)
+	$brush.TranslateTransform($rect.X, $rect.Y)
+	$g.FillRectangle($brush, $rect)
+	$brush.Dispose()
+}
+
+function Save-Layer([string]$name, [scriptblock]$drawBlock) {
+	$bitmap = [System.Drawing.Bitmap]::new($canvasWidth, $canvasHeight, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
+	$graphics = [System.Drawing.Graphics]::FromImage($bitmap)
+	$graphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+	$graphics.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+	$graphics.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
+	& $drawBlock $graphics
+	$path = Join-Path $outDir $name
+	$bitmap.Save($path, [System.Drawing.Imaging.ImageFormat]::Png)
+	$graphics.Dispose()
+	$bitmap.Dispose()
+	Write-Host $path
+}
+
+$material = [System.Drawing.Bitmap]::new($materialPath)
+$floorWet = New-CropBitmap $material 590 850 240 210
+$floorMud = New-CropBitmap $material 285 850 285 210
+$floorStone = New-CropBitmap $material 20 850 300 210
+$floorBroken = New-CropBitmap $material 20 1080 260 160
+$wallStrip = New-CropBitmap $material 813 708 250 120
+$wallCarved = New-CropBitmap $material 1110 58 120 320
+$debrisTile = New-CropBitmap $material 642 392 280 235
+$plankTile = New-CropBitmap $material 1028 754 150 230
+$doorTile = New-CropBitmap $material 1030 26 140 140
+
+$rooms = @(
+	@{ id="safe"; rect=@(520,3000,360,220); tone="safe"; texture=$floorStone },
+	@{ id="canal"; rect=@(580,2660,360,220); tone="mud"; texture=$floorMud },
+	@{ id="side"; rect=@(580,2320,360,220); tone="wet"; texture=$floorWet },
+	@{ id="silt"; rect=@(580,1980,420,260); tone="mud"; texture=$floorMud },
+	@{ id="gate"; rect=@(580,1640,420,260); tone="gate"; texture=$floorWet },
+	@{ id="locked"; rect=@(160,2000,340,220); tone="locked"; texture=$floorWet }
+)
+
+$paths = @(
+	@(670,2880,120,120),
+	@(700,2540,120,120),
+	@(700,2240,120,80),
+	@(730,1900,120,80),
+	@(500,2050,80,120),
+	@(460,1710,390,120),
+	@(730,2050,1250,120),
+	@(730,1710,810,120),
+	@(1420,1710,120,180),
+	@(1420,1770,800,120)
+)
+
+$doorRect = @(500,2050,80,120)
+$extractPoint = @(540,3110)
+$coreEntry = @(1490,1770)
+
+function Draw-WallFrame([System.Drawing.Graphics]$g, [System.Drawing.RectangleF]$r, [float]$thickness) {
+	$shadow = New-Brush 54 0 0 0
+	$g.FillRectangle($shadow, [System.Drawing.RectangleF]::new($r.X - 14, $r.Y - 14, $r.Width + 28, $r.Height + 28))
+	$shadow.Dispose()
+
+	$top = [System.Drawing.RectangleF]::new($r.X - $thickness, $r.Y - $thickness, $r.Width + $thickness * 2, $thickness)
+	$bottom = [System.Drawing.RectangleF]::new($r.X - $thickness, $r.Bottom, $r.Width + $thickness * 2, $thickness)
+	$left = [System.Drawing.RectangleF]::new($r.X - $thickness, $r.Y, $thickness, $r.Height)
+	$right = [System.Drawing.RectangleF]::new($r.Right, $r.Y, $thickness, $r.Height)
+	$baseBrush = New-Brush 156 21 31 28
+	$g.FillRectangle($baseBrush, $top)
+	$g.FillRectangle($baseBrush, $bottom)
+	$g.FillRectangle($baseBrush, $left)
+	$g.FillRectangle($baseBrush, $right)
+	$baseBrush.Dispose()
+	Draw-ImageAlpha $g $wallStrip $top 0.42
+	Draw-ImageAlpha $g $wallStrip $bottom 0.38
+	Draw-ImageAlpha $g $wallCarved $left 0.34
+	Draw-ImageAlpha $g $wallCarved $right 0.34
+
+	$outerPen = New-Pen 125 12 17 15 3.0
+	$innerPen = New-Pen 84 147 120 72 1.4
+	$highlightPen = New-Pen 52 219 175 88 1.0
+	$g.DrawRectangle($outerPen, $r.X - 9, $r.Y - 9, $r.Width + 18, $r.Height + 18)
+	$g.DrawRectangle($innerPen, $r.X + 10, $r.Y + 10, $r.Width - 20, $r.Height - 20)
+	$g.DrawLine($highlightPen, $r.X + 28, $r.Y + 13, $r.Right - 28, $r.Y + 13)
+	$outerPen.Dispose()
+	$innerPen.Dispose()
+	$highlightPen.Dispose()
+}
+
+Save-Layer "huanghe_muddy_corridor_floor_v6.png" {
+	param($g)
+	$rand = [System.Random]::new(14725)
+	foreach ($p in $paths) {
+		$r = World-Rect $p[0] $p[1] $p[2] $p[3]
+		Draw-ImageAlpha $g $floorWet $r 0.82
+		$pathTint = New-Brush 96 13 28 24
+		$g.FillRectangle($pathTint, $r)
+		$pathTint.Dispose()
+	}
+	foreach ($room in $rooms) {
+		$rr = $room.rect
+		$r = World-Rect $rr[0] $rr[1] $rr[2] $rr[3]
+		Draw-ImageAlpha $g $room.texture $r 0.88
+		if ($room.id -eq "silt" -or $room.id -eq "canal") {
+			Draw-ImageAlpha $g $floorBroken $r 0.12
+		}
+		switch ($room.tone) {
+			"safe" { $tint = New-Brush 44 24 73 55 }
+			"locked" { $tint = New-Brush 66 25 34 68 }
+			"gate" { $tint = New-Brush 54 25 45 37 }
+			"wet" { $tint = New-Brush 42 18 58 55 }
+			default { $tint = New-Brush 54 55 45 30 }
+		}
+		$g.FillRectangle($tint, $r)
+		$tint.Dispose()
+	}
+	$mudBrush = New-Brush 34 102 83 43
+	$waterBrush = New-Brush 36 38 103 94
+	for ($i = 0; $i -lt 120; $i++) {
+		$x = $rand.Next(80, 1640)
+		$y = $rand.Next(70, 1620)
+		$w = $rand.Next(10, 60)
+		$h = $rand.Next(5, 25)
+		$spotBrush = $mudBrush
+		if ($i % 4 -eq 0) {
+			$spotBrush = $waterBrush
+		}
+		$g.FillEllipse($spotBrush, $x, $y, $w, $h)
+	}
+	$mudBrush.Dispose()
+	$waterBrush.Dispose()
+
+	$streamPen = New-Pen 38 75 160 145 2.4
+	for ($i = 0; $i -lt 8; $i++) {
+		$x1 = 620 + $rand.Next(-20, 420)
+		$y1 = 140 + $rand.Next(0, 1270)
+		$g.DrawLine($streamPen, $x1, $y1, $x1 + $rand.Next(150, 410), $y1 + $rand.Next(-9, 9))
+	}
+	$streamPen.Dispose()
+
+	$sealBrush = New-Brush 52 57 196 117
+	$sealPen = New-Pen 120 89 228 138 2.4
+	$cx = $extractPoint[0] - $originX
+	$cy = $extractPoint[1] - $originY
+	$g.FillEllipse($sealBrush, $cx - 50, $cy - 50, 100, 100)
+	$g.DrawEllipse($sealPen, $cx - 50, $cy - 50, 100, 100)
+	$sealBrush.Dispose()
+	$sealPen.Dispose()
+
+	$corePen = New-Pen 85 90 206 207 3.0
+	$g.DrawLine($corePen, $coreEntry[0] - $originX - 70, $coreEntry[1] - $originY, $coreEntry[0] - $originX + 70, $coreEntry[1] - $originY)
+	$corePen.Dispose()
+}
+
+Save-Layer "huanghe_muddy_corridor_walls_v6.png" {
+	param($g)
+	$pathPen = New-Pen 42 64 88 72 5.0
+	$pathGold = New-Pen 34 140 111 64 1.2
+	foreach ($p in $paths) {
+		$r = World-Rect $p[0] $p[1] $p[2] $p[3]
+		$g.DrawRectangle($pathPen, $r.X, $r.Y, $r.Width, $r.Height)
+		$g.DrawLine($pathGold, $r.X + 10, $r.Y + 5, $r.Right - 10, $r.Y + 5)
+	}
+	$pathPen.Dispose()
+	$pathGold.Dispose()
+
+	foreach ($room in $rooms) {
+		$rr = $room.rect
+		$r = World-Rect $rr[0] $rr[1] $rr[2] $rr[3]
+		Draw-WallFrame $g $r 18
+	}
+
+	$door = World-Rect $doorRect[0] $doorRect[1] $doorRect[2] $doorRect[3]
+	Draw-ImageAlpha $g $doorTile $door 0.42
+	$doorFill = New-Brush 116 128 89 34
+	$doorPen = New-Pen 184 210 151 62 2.6
+	$g.FillRectangle($doorFill, $door)
+	$g.DrawRectangle($doorPen, $door.X, $door.Y, $door.Width, $door.Height)
+	for ($i = 1; $i -le 3; $i++) {
+		$y = $door.Y + $i * $door.Height / 4
+		$g.DrawLine($doorPen, $door.X + 9, $y, $door.Right - 9, $y)
+	}
+	$doorFill.Dispose()
+	$doorPen.Dispose()
+}
+
+Save-Layer "huanghe_muddy_corridor_props_v6.png" {
+	param($g)
+	$rand = [System.Random]::new(31415)
+	$crackPen = New-Pen 70 16 24 22 1.5
+	for ($i = 0; $i -lt 42; $i++) {
+		$x = $rand.Next(170, 1580)
+		$y = $rand.Next(120, 1560)
+		$g.DrawLine($crackPen, $x, $y, $x + $rand.Next(-22, 40), $y + $rand.Next(12, 45))
+	}
+	$crackPen.Dispose()
+
+	foreach ($prop in @(
+		@(620,1730,132,58,0.34,$plankTile),
+		@(720,2040,126,54,0.28,$plankTile),
+		@(610,2442,118,52,0.28,$plankTile),
+		@(1418,1782,150,62,0.32,$plankTile),
+		@(610,1968,150,110,0.24,$debrisTile),
+		@(208,2046,130,95,0.24,$debrisTile),
+		@(1450,1900,130,90,0.22,$debrisTile)
+	)) {
+		$r = World-Rect $prop[0] $prop[1] $prop[2] $prop[3]
+		Draw-ImageAlpha $g $prop[5] $r $prop[4]
+	}
+
+	$door = World-Rect $doorRect[0] $doorRect[1] $doorRect[2] $doorRect[3]
+	$chainPen = New-Pen 128 181 151 82 2.2
+	$g.DrawLine($chainPen, $door.X + 12, $door.Y + 16, $door.Right - 12, $door.Bottom - 16)
+	$g.DrawLine($chainPen, $door.Right - 12, $door.Y + 16, $door.X + 12, $door.Bottom - 16)
+	$chainPen.Dispose()
+
+	$ropePen = New-Pen 135 189 162 88 3.0
+	$cx = $extractPoint[0] - $originX
+	$cy = $extractPoint[1] - $originY
+	$g.DrawEllipse($ropePen, $cx - 35, $cy - 35, 70, 70)
+	$g.DrawLine($ropePen, $cx - 22, $cy + 18, $cx + 30, $cy - 28)
+	$ropePen.Dispose()
+}
+
+Save-Layer "huanghe_muddy_corridor_foreground_v6.png" {
+	param($g)
+	$shadow = New-Brush 38 0 0 0
+	$topShadow = New-Brush 46 0 0 0
+	foreach ($room in $rooms) {
+		$rr = $room.rect
+		$r = World-Rect $rr[0] $rr[1] $rr[2] $rr[3]
+		$g.FillRectangle($topShadow, [System.Drawing.RectangleF]::new($r.X - 12, $r.Y - 18, $r.Width + 24, 26))
+		$g.FillRectangle($shadow, [System.Drawing.RectangleF]::new($r.X - 8, $r.Bottom - 8, $r.Width + 16, 18))
+	}
+	foreach ($p in $paths) {
+		$r = World-Rect $p[0] $p[1] $p[2] $p[3]
+		$g.FillRectangle($shadow, [System.Drawing.RectangleF]::new($r.X, $r.Y, $r.Width, 5))
+	}
+	$shadow.Dispose()
+	$topShadow.Dispose()
+}
+
+$previewPath = Join-Path $outDir "huanghe_muddy_corridor_preview_v6.png"
+$preview = [System.Drawing.Bitmap]::new($canvasWidth, $canvasHeight, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
+$pg = [System.Drawing.Graphics]::FromImage($preview)
+$pg.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$pg.Clear([System.Drawing.Color]::FromArgb(255, 5, 7, 6))
+foreach ($name in @(
+	"huanghe_muddy_corridor_floor_v6.png",
+	"huanghe_muddy_corridor_walls_v6.png",
+	"huanghe_muddy_corridor_props_v6.png",
+	"huanghe_muddy_corridor_foreground_v6.png"
+)) {
+	$layerPath = Join-Path $outDir $name
+	$layer = [System.Drawing.Bitmap]::new($layerPath)
+	$pg.DrawImage($layer, 0, 0, $canvasWidth, $canvasHeight)
+	$layer.Dispose()
+}
+$preview.Save($previewPath, [System.Drawing.Imaging.ImageFormat]::Png)
+$pg.Dispose()
+$preview.Dispose()
+Write-Host $previewPath
+
+foreach ($asset in @($floorWet, $floorMud, $floorStone, $wallStrip, $wallCarved, $debrisTile, $plankTile, $doorTile, $material)) {
+	$asset.Dispose()
+}

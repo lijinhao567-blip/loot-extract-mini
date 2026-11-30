@@ -1,0 +1,91 @@
+{
+	"default": {
+		"凡陵": {
+			"name": "守墓古尸",
+			"hp": 55,
+			"armor": 18,
+			"speed": 8,
+			"attack": 12
+		},
+		"秘陵": {
+			"name": "精锐守墓者",
+			"hp": 75,
+			"armor": 28,
+			"speed": 11,
+			"attack": 18
+		},
+		"天陵": {
+			"name": "高危机关傀儡",
+			"hp": 90,
+			"armor": 34,
+			"speed": 13,
+			"attack": 22
+		}
+	},
+	"黄河地下陵寝": {
+		"凡陵": {
+			"name": "湿尸巡墓者",
+			"hp": 55,
+			"armor": 18,
+			"speed": 8,
+			"attack": 12
+		},
+		"秘陵": {
+			"name": "陵寝镇墓尸",
+			"hp": 72,
+			"armor": 26,
+			"speed": 9,
+			"attack": 16
+		},
+		"default": {
+			"name": "湿尸巡墓者",
+			"hp": 55,
+			"armor": 18,
+			"speed": 8,
+			"attack": 12
+		},
+		"天陵": {
+			"name": "陵寝镇墓尸",
+			"hp": 90,
+			"armor": 34,
+			"speed": 13,
+			"attack": 22
+		}
+	},
+	"秦岭龙脉皇陵": {
+		"default": {
+			"name": "石俑守卫",
+			"hp": 62,
+			"armor": 20,
+			"speed": 10,
+			"attack": 14
+		}
+	},
+	"苗疆蛊墓": {
+		"default": {
+			"name": "蛊尸守卫",
+			"hp": 78,
+			"armor": 30,
+			"speed": 11,
+			"attack": 18
+		}
+	},
+	"沙漠楼兰废陵": {
+		"default": {
+			"name": "楼兰怨卫",
+			"hp": 92,
+			"armor": 36,
+			"speed": 13,
+			"attack": 23
+		}
+	},
+	"昆仑仙墟地宫": {
+		"default": {
+			"name": "昆仑机关傀儡",
+			"hp": 105,
+			"armor": 42,
+			"speed": 14,
+			"attack": 26
+		}
+	}
+}

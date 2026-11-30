@@ -1,0 +1,502 @@
+[gd_scene load_steps=7 format=3 uid="uid://b7w03g6wmcr2f"]
+
+[ext_resource type="Script" path="res://scripts/raid_map.gd" id="1_2l1qm"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="2_tl33m"]
+[ext_resource type="Script" path="res://scripts/event_point.gd" id="3_h1r4b"]
+[ext_resource type="Script" path="res://scripts/warehouse_grid.gd" id="4_grid"]
+[ext_resource type="Script" path="res://scripts/raid_atmosphere.gd" id="6_atmosphere"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
+size = Vector2(22.4, 22.4)
+
+[node name="RaidMap" type="Node2D"]
+script = ExtResource("1_2l1qm")
+
+[node name="Ground" type="ColorRect" parent="."]
+z_index = -100
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.0823529, 0.156863, 0.117647, 1)
+
+[node name="MapTexture" type="Sprite2D" parent="."]
+centered = false
+
+[node name="Atmosphere" type="Node2D" parent="."]
+script = ExtResource("6_atmosphere")
+
+[node name="PathStripeA" type="ColorRect" parent="."]
+visible = false
+offset_left = 140.0
+offset_top = 180.0
+offset_right = 1140.0
+offset_bottom = 240.0
+color = Color(0.168627, 0.223529, 0.137255, 1)
+
+[node name="PathStripeB" type="ColorRect" parent="."]
+visible = false
+offset_left = 420.0
+offset_top = 80.0
+offset_right = 500.0
+offset_bottom = 620.0
+color = Color(0.168627, 0.223529, 0.137255, 1)
+
+[node name="Player" type="CharacterBody2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(161, 538)
+z_index = 4
+script = ExtResource("2_tl33m")
+groups = ["player"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+shape = SubResource("RectangleShape2D_player")
+
+[node name="BodyVisual" type="Polygon2D" parent="Player"]
+visible = false
+color = Color(0.65098, 0.894118, 0.462745, 1)
+polygon = PackedVector2Array(-12, -12, 12, -12, 12, 12, -12, 12)
+
+[node name="Shadow" type="Polygon2D" parent="Player"]
+z_index = -3
+scale = Vector2(0.8, 0.8)
+color = Color(0, 0, 0, 0.32)
+polygon = PackedVector2Array(-15, 4, -12, 10, -6, 14, 0, 15, 6, 14, 12, 10, 15, 4, 12, 0, 6, -2, 0, -3, -6, -2, -12, 0)
+
+[node name="FeetGlow" type="Polygon2D" parent="Player"]
+z_index = -2
+position = Vector2(1, 5)
+scale = Vector2(0.8, 0.8)
+color = Color(1, 0.807843, 0.356863, 0.18)
+polygon = PackedVector2Array(-12, 0, -10, 6, -4, 10, 4, 10, 10, 6, 12, 0, 10, -5, 4, -8, -4, -8, -10, -5)
+
+[node name="PlayerSprite" type="Sprite2D" parent="Player"]
+position = Vector2(0, -46.4)
+scale = Vector2(0.0704, 0.0704)
+
+[node name="PlayerCamera" type="Camera2D" parent="Player"]
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+zoom = Vector2(1.18, 1.18)
+limit_left = 0
+limit_top = 0
+limit_right = 2560
+limit_bottom = 1440
+enabled = true
+
+[node name="LootPoint" type="Area2D" parent="."]
+position = Vector2(456, 201)
+script = ExtResource("3_h1r4b")
+groups = ["event_point"]
+event_type = "loot"
+event_title = "补给箱"
+description = "你发现了一组被遗弃的补给箱，也许能摸到好东西。"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LootPoint"]
+shape = SubResource("RectangleShape2D_player")
+
+[node name="Marker" type="ColorRect" parent="LootPoint"]
+offset_left = -18.0
+offset_top = -18.0
+offset_right = 18.0
+offset_bottom = 18.0
+color = Color(0.929412, 0.796078, 0.403922, 1)
+
+[node name="MarkerIcon" type="Sprite2D" parent="LootPoint"]
+visible = false
+position = Vector2(0, 0)
+
+[node name="EnemyPoint" type="Area2D" parent="."]
+position = Vector2(462, 478)
+script = ExtResource("3_h1r4b")
+groups = ["event_point"]
+event_type = "enemy"
+event_title = "敌对巡逻队"
+description = "前方出现敌对巡逻队，他们已经注意到你的动静。"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnemyPoint"]
+shape = SubResource("RectangleShape2D_player")
+
+[node name="Marker" type="ColorRect" parent="EnemyPoint"]
+offset_left = -18.0
+offset_top = -18.0
+offset_right = 18.0
+offset_bottom = 18.0
+color = Color(0.823529, 0.352941, 0.345098, 1)
+
+[node name="MarkerIcon" type="Sprite2D" parent="EnemyPoint"]
+visible = false
+position = Vector2(0, 0)
+
+[node name="ExtractPoint" type="Area2D" parent="."]
+position = Vector2(1047, 196)
+script = ExtResource("3_h1r4b")
+groups = ["event_point"]
+event_type = "extract"
+event_title = "撤离点"
+description = "撤离通道已经打开，你可以结束本局并带走当前收益。"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ExtractPoint"]
+shape = SubResource("RectangleShape2D_player")
+
+[node name="Marker" type="ColorRect" parent="ExtractPoint"]
+offset_left = -18.0
+offset_top = -18.0
+offset_right = 18.0
+offset_bottom = 18.0
+color = Color(0.439216, 0.827451, 0.564706, 1)
+
+[node name="MarkerIcon" type="Sprite2D" parent="ExtractPoint"]
+visible = false
+position = Vector2(0, 0)
+
+[node name="UILayer" type="CanvasLayer" parent="."]
+
+[node name="HudPanel" type="PanelContainer" parent="UILayer"]
+offset_left = 18.0
+offset_top = 14.0
+offset_right = 320.0
+offset_bottom = 82.0
+
+[node name="HudMargin" type="MarginContainer" parent="UILayer/HudPanel"]
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 0
+
+[node name="HudVBox" type="VBoxContainer" parent="UILayer/HudPanel/HudMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MapName" type="Label" parent="UILayer/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "地图：黄河地下陵寝"
+
+[node name="ModeName" type="Label" parent="UILayer/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "模式：凡陵"
+
+[node name="TimerLabel" type="Label" parent="UILayer/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "剩余 05:00"
+
+[node name="TipText" type="Label" parent="UILayer/HudPanel/HudMargin/HudVBox"]
+visible = false
+layout_mode = 2
+autowrap_mode = 3
+text = "WASD / 方向键移动。靠近物资、敌人或撤离点后按 F 互动；当前已接入点位图标占位。"
+
+[node name="PlayerStats" type="Label" parent="UILayer/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "血量：100    护甲：0\n速度：10    攻击：10"
+
+[node name="CarryStats" type="Label" parent="UILayer/HudPanel/HudMargin/HudVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "背包：0/6    保险：0/2"
+
+[node name="CarryGridPanel" type="PanelContainer" parent="UILayer"]
+visible = false
+offset_left = 1010.0
+offset_top = 92.0
+offset_right = 1262.0
+offset_bottom = 394.0
+
+[node name="CarryGridMargin" type="MarginContainer" parent="UILayer/CarryGridPanel"]
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="CarryGridVBox" type="VBoxContainer" parent="UILayer/CarryGridPanel/CarryGridMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BackpackTitle" type="Label" parent="UILayer/CarryGridPanel/CarryGridMargin/CarryGridVBox"]
+layout_mode = 2
+text = "背包格子"
+
+[node name="BackpackGrid" type="Control" parent="UILayer/CarryGridPanel/CarryGridMargin/CarryGridVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("4_grid")
+columns = 3
+rows = 2
+cell_size = 32
+
+[node name="InsuranceTitle" type="Label" parent="UILayer/CarryGridPanel/CarryGridMargin/CarryGridVBox"]
+layout_mode = 2
+text = "保险格子"
+
+[node name="InsuranceGrid" type="Control" parent="UILayer/CarryGridPanel/CarryGridMargin/CarryGridVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("4_grid")
+columns = 2
+rows = 1
+cell_size = 32
+
+[node name="LeaveRunButton" type="Button" parent="UILayer"]
+offset_left = 1170.0
+offset_top = 14.0
+offset_right = 1248.0
+offset_bottom = 48.0
+theme_override_font_sizes/font_size = 16
+text = "返回"
+
+[node name="InteractPrompt" type="Label" parent="UILayer"]
+unique_name_in_owner = true
+visible = false
+offset_left = 470.0
+offset_top = 646.0
+offset_right = 810.0
+offset_bottom = 694.0
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "按 F 互动"
+
+[node name="LogPanel" type="PanelContainer" parent="UILayer"]
+visible = false
+offset_left = 18.0
+offset_top = 528.0
+offset_right = 520.0
+offset_bottom = 700.0
+
+[node name="LogMargin" type="MarginContainer" parent="UILayer/LogPanel"]
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="RunLog" type="RichTextLabel" parent="UILayer/LogPanel/LogMargin"]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = false
+scroll_following = true
+
+[node name="EventPanel" type="PanelContainer" parent="UILayer"]
+unique_name_in_owner = true
+visible = false
+z_index = 20
+offset_left = 360.0
+offset_top = 150.0
+offset_right = 920.0
+offset_bottom = 610.0
+
+[node name="EventMargin" type="MarginContainer" parent="UILayer/EventPanel"]
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="EventVBox" type="VBoxContainer" parent="UILayer/EventPanel/EventMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="EventTitle" type="Label" parent="UILayer/EventPanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "事件标题"
+
+[node name="EventText" type="RichTextLabel" parent="UILayer/EventPanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 90)
+bbcode_enabled = false
+
+[node name="LootGrid" type="Control" parent="UILayer/EventPanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+script = ExtResource("4_grid")
+columns = 6
+rows = 3
+cell_size = 44
+
+[node name="EventButtons" type="VBoxContainer" parent="UILayer/EventPanel/EventMargin/EventVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SearchPanel" type="PanelContainer" parent="UILayer"]
+unique_name_in_owner = true
+visible = false
+z_index = 30
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 1256.0
+offset_bottom = 696.0
+
+[node name="SearchMargin" type="MarginContainer" parent="UILayer/SearchPanel"]
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 14
+
+[node name="SearchVBox" type="VBoxContainer" parent="UILayer/SearchPanel/SearchMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SearchTopRow" type="HBoxContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox"]
+layout_mode = 2
+
+[node name="SearchContainerIcon" type="TextureRect" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchTopRow"]
+unique_name_in_owner = true
+visible = false
+clip_contents = true
+custom_minimum_size = Vector2(72, 72)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SearchTitle" type="Label" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchTopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "搜索：物资点"
+
+[node name="SearchRunValue" type="Label" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchTopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(230, 42)
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "当局价值：0"
+
+[node name="SearchCloseButton" type="Button" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchTopRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(96, 42)
+text = "返回"
+
+[node name="SearchBody" type="HBoxContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="SearchLeftPanel" type="PanelContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody"]
+layout_mode = 2
+custom_minimum_size = Vector2(350, 0)
+
+[node name="SearchLeftMargin" type="MarginContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchLeftPanel"]
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="SearchLeftVBox" type="VBoxContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchLeftPanel/SearchLeftMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SearchEquipmentInfo" type="RichTextLabel" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchLeftPanel/SearchLeftMargin/SearchLeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 235)
+bbcode_enabled = true
+text = "本局携带"
+
+[node name="SearchInsuranceTitle" type="Label" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchLeftPanel/SearchLeftMargin/SearchLeftVBox"]
+layout_mode = 2
+text = "保险"
+
+[node name="SearchInsuranceGrid" type="Control" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchLeftPanel/SearchLeftMargin/SearchLeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("4_grid")
+columns = 2
+rows = 1
+cell_size = 68
+
+[node name="SearchMiddlePanel" type="PanelContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SearchMiddleMargin" type="MarginContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchMiddlePanel"]
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="SearchMiddleVBox" type="VBoxContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchMiddlePanel/SearchMiddleMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SearchBackpackTitle" type="Label" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchMiddlePanel/SearchMiddleMargin/SearchMiddleVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "背包"
+
+[node name="SearchBackpackGrid" type="Control" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchMiddlePanel/SearchMiddleMargin/SearchMiddleVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+script = ExtResource("4_grid")
+columns = 3
+rows = 2
+cell_size = 68
+
+[node name="SearchDiscardZone" type="PanelContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchMiddlePanel/SearchMiddleMargin/SearchMiddleVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 72)
+
+[node name="SearchDiscardLabel" type="Label" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchMiddlePanel/SearchMiddleMargin/SearchMiddleVBox/SearchDiscardZone"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "丢弃区：把背包/保险中的物品拖到这里会直接丢掉"
+
+[node name="SearchRightPanel" type="PanelContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(430, 0)
+
+[node name="SearchRightMargin" type="MarginContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchRightPanel"]
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="SearchRightVBox" type="VBoxContainer" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchRightPanel/SearchRightMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SearchLootTitle" type="Label" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchRightPanel/SearchRightMargin/SearchRightVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "物资"
+
+[node name="SearchLootGrid" type="Control" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchRightPanel/SearchRightMargin/SearchRightVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("4_grid")
+columns = 6
+rows = 3
+cell_size = 58
+
+[node name="SearchStatus" type="RichTextLabel" parent="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchBody/SearchRightPanel/SearchRightMargin/SearchRightVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = false
+text = "搜索状态"
+
+[node name="HintDialog" type="AcceptDialog" parent="UILayer"]
+unique_name_in_owner = true
+title = "提示"
+
+[connection signal="pressed" from="UILayer/LeaveRunButton" to="." method="_on_leave_run_pressed"]
+[connection signal="pressed" from="UILayer/SearchPanel/SearchMargin/SearchVBox/SearchTopRow/SearchCloseButton" to="." method="_leave_loot_search"]
+[connection signal="body_entered" from="LootPoint" to="LootPoint" method="_on_body_entered"]
+[connection signal="body_entered" from="EnemyPoint" to="EnemyPoint" method="_on_body_entered"]
+[connection signal="body_entered" from="ExtractPoint" to="ExtractPoint" method="_on_body_entered"]

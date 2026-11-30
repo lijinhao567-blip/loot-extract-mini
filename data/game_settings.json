@@ -1,0 +1,11 @@
+{
+	"purchase_cost_enabled": false,
+	"persist_armor_damage_on_extract": true,
+	"persist_armor_damage_on_failure": true,
+	"remove_broken_armor": true,
+	"run_time_limits": {
+		"凡陵": 300,
+		"秘陵": 240,
+		"天陵": 180
+	}
+}

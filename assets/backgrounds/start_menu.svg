@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06100f"/>
+      <stop offset="0.55" stop-color="#10201b"/>
+      <stop offset="1" stop-color="#2a2115"/>
+    </linearGradient>
+    <radialGradient id="jade" cx="50%" cy="42%" r="42%">
+      <stop offset="0" stop-color="#78d39a" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#78d39a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#jade)"/>
+  <rect x="40" y="40" width="1200" height="640" rx="18" fill="none" stroke="#8d6a2a" stroke-width="6" opacity="0.6"/>
+  <path d="M0 610 C180 565 320 595 480 560 C690 515 820 585 1020 535 C1130 508 1210 500 1280 520 L1280 720 L0 720 Z" fill="#0a1714" opacity="0.86"/>
+  <path d="M360 590 L465 245 L815 245 L920 590 Z" fill="#1c211d" stroke="#c7a24b" stroke-width="14" opacity="0.96"/>
+  <path d="M470 590 L535 325 L745 325 L810 590 Z" fill="#08100d" stroke="#7bdc95" stroke-width="7"/>
+  <circle cx="640" cy="420" r="120" fill="none" stroke="#c7a24b" stroke-width="8" opacity="0.82"/>
+  <circle cx="640" cy="420" r="64" fill="none" stroke="#7bdc95" stroke-width="6" opacity="0.9"/>
+  <path d="M580 420 H700 M640 360 V480" stroke="#f0e4c8" stroke-width="6" opacity="0.8"/>
+  <g stroke="#c3a24d" stroke-width="2" opacity="0.24">
+    <path d="M110 120 L340 120"/>
+    <path d="M940 120 L1170 120"/>
+    <path d="M140 160 L300 160"/>
+    <path d="M980 160 L1140 160"/>
+  </g>
+  <text x="640" y="665" text-anchor="middle" font-family="serif" font-size="30" fill="#f2e6ca" opacity="0.82">START MENU PLACEHOLDER</text>
+</svg>

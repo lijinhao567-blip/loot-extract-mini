@@ -1,0 +1,3776 @@
+{
+	"search_loot": [
+		{
+			"name": "残破陶片",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 15,
+			"value": 15,
+			"sell_value": 15,
+			"size": [
+				1,
+				1
+			],
+			"description": "古墓陪葬陶罐的破碎残片，质地粗糙，无完整纹饰，仅能作为基础废品变现，在墓道角落、碎石堆中大概率掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "锈蚀铁钉",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 10,
+			"value": 10,
+			"sell_value": 10,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代棺木、墓门固定用的铁钉，长期埋于地下已严重锈蚀，质地脆弱易断，所有古墓场景均有掉落，无其他用途。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "旧布残片",
+			"category": "收集品",
+			"subtype": "织物残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 12,
+			"value": 12,
+			"sell_value": 12,
+			"size": [
+				1,
+				1
+			],
+			"description": "陪葬衣物、棺布的破碎残片，颜色暗沉、质地腐朽，部分残片带有模糊的麻布纹理，在棺椁周边、陪葬坑中易找到。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "普通古铜钱",
+			"category": "收集品",
+			"subtype": "货币类收集品",
+			"collection_group": "古币类",
+			"quality": "白",
+			"price": 5,
+			"value": 5,
+			"sell_value": 5,
+			"size": [
+				1,
+				1
+			],
+			"description": "最基础的古代流通铜钱，字迹模糊，边缘磨损严重，可能是盗墓者遗留或陪葬品，可直接作为游戏内基础货币使用，全地图随机掉落。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "碎石玉屑",
+			"category": "收集品",
+			"subtype": "玉石残件",
+			"collection_group": "玉器珍宝类",
+			"quality": "白",
+			"price": 20,
+			"value": 20,
+			"sell_value": 20,
+			"size": [
+				1,
+				1
+			],
+			"description": "玉石器物破碎后产生的细小碎屑，颜色暗淡，无任何雕琢痕迹，在玉器陪葬区、石俑破碎处大概率掉落，可用于合成基础玉饰材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "粗陶烟壶",
+			"category": "收集品",
+			"subtype": "简易器物",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 25,
+			"value": 25,
+			"sell_value": 25,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代平民或低阶官员使用的粗陶烟壶，无纹饰，器型简陋，部分有磕碰痕迹，多在墓道侧室、侍从陪葬坑中掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "残破竹简",
+			"category": "收集品",
+			"subtype": "文书残件",
+			"collection_group": "文书典籍类",
+			"quality": "白",
+			"price": 18,
+			"value": 18,
+			"sell_value": 18,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代竹简的破碎片段，字迹模糊不清，多为普通记事内容，长期受潮已部分腐朽，仅能变现，在主墓室角落、文书陪葬区掉落。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "锈蚀铜环",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "金属礼器类",
+			"quality": "白",
+			"price": 16,
+			"value": 16,
+			"sell_value": 16,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代棺木、器物上的装饰铜环，锈蚀严重，无完整造型，部分可看到简单的圆形纹路，在棺椁周边、废弃器物堆中易找到。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "土陶油灯",
+			"category": "收集品",
+			"subtype": "简易器物",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 28,
+			"value": 28,
+			"sell_value": 28,
+			"size": [
+				1,
+				1
+			],
+			"description": "古墓中用于照明的简易土陶油灯，无纹饰，灯芯已腐朽，器身有少量泥土附着，多在墓道、侧室的墙角处掉落，变现价值略高于普通残件。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "长条陶片",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 18,
+			"value": 18,
+			"sell_value": 18,
+			"size": [
+				2,
+				1
+			],
+			"description": "古墓陶罐破碎后的长条状残片，质地粗糙，带有模糊弦纹，在墓道碎石堆、侧室角落掉落，仅能作为基础废品变现，体积偏长需占用横向2格背包。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "粗铁棺钉",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 14,
+			"value": 14,
+			"sell_value": 14,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代普通棺木用粗铁棺钉，锈蚀严重，质地偏软，保留长条造型，在棺椁周边、墓门缝隙掉落，需占用横向2格背包，无其他用途，仅可变现。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "麻布长条",
+			"category": "收集品",
+			"subtype": "织物残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 13,
+			"value": 13,
+			"sell_value": 13,
+			"size": [
+				2,
+				1
+			],
+			"description": "陪葬衣物的长条状残片，质地腐朽，可看到简单麻布纹理，在侍从陪葬坑、棺椁外侧掉落，需占用横向2格背包，仅能变现。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "陶制灯座残件",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 22,
+			"value": 22,
+			"sell_value": 22,
+			"size": [
+				1,
+				2
+			],
+			"description": "土陶油灯的灯座残件，质地粗糙，无纹饰，体积偏高，需占用纵向2格背包，在墓道墙角、祭祀台周边掉落，仅能变现。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "玉渣团",
+			"category": "收集品",
+			"subtype": "玉石残件",
+			"collection_group": "玉器珍宝类",
+			"quality": "白",
+			"price": 25,
+			"value": 25,
+			"sell_value": 25,
+			"size": [
+				1,
+				2
+			],
+			"description": "玉石破碎后的细小碎渣凝结团，颜色暗淡，无雕琢痕迹，质地粗糙，在玉器陪葬区角落掉落，需占用纵向2格背包，仅可变现。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陶制祭祀盘残件",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 26,
+			"value": 26,
+			"sell_value": 26,
+			"size": [
+				2,
+				2
+			],
+			"description": "土陶祭祀盘的破碎残件，质地粗糙，带有简单祭祀纹饰，体积较大，需占用2×2方格背包，在祭祀台周边、主墓室角落掉落，仅能变现。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "锈蚀铜片堆",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "金属礼器类",
+			"quality": "白",
+			"price": 24,
+			"value": 24,
+			"sell_value": 24,
+			"size": [
+				2,
+				2
+			],
+			"description": "多片锈蚀铜片的堆积件，无完整造型，锈蚀严重，质地脆弱，在器物堆、碎石堆中掉落，需占用2×2方格背包，仅可变现。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "完整陶碗",
+			"category": "收集品",
+			"subtype": "古陶器",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 150,
+			"value": 150,
+			"sell_value": 150,
+			"size": [
+				1,
+				1
+			],
+			"description": "保存完整的古代陪葬陶碗，质地规整，碗身带有简单弦纹，无破损，变现价值稳定，在侧室陪葬台、器物架上大概率掉落，可用于合成简易祭祀道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜铁钉",
+			"category": "收集品",
+			"subtype": "古金属件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 100,
+			"value": 100,
+			"sell_value": 100,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代棺椁专用青铜铁钉，锈蚀较轻，质地坚硬，保留完整造型，比普通铁钉更具价值，在主墓室棺椁周边、墓门连接处掉落，可用于合成基础破障工具。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "麻布残幅",
+			"category": "收集品",
+			"subtype": "织物件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 120,
+			"value": 120,
+			"sell_value": 120,
+			"size": [
+				1,
+				1
+			],
+			"description": "陪葬衣物的完整残幅，质地相对完好，可清晰看到麻布纹理，部分带有简单染色痕迹，在侍从陪葬坑、棺椁内部掉落，可用于合成简易防护布条。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "制式古铜钱",
+			"category": "收集品",
+			"subtype": "货币类收集品",
+			"collection_group": "古币类",
+			"quality": "绿",
+			"price": 50,
+			"value": 50,
+			"sell_value": 50,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代官方制式流通铜钱，字迹清晰，边缘磨损较轻，铸造规整，可直接作为基础货币使用，也可用于合成高阶货币，在主墓室、文书陪葬区掉落概率较高。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "玉料碎块",
+			"category": "收集品",
+			"subtype": "玉石件",
+			"collection_group": "玉器珍宝类",
+			"quality": "绿",
+			"price": 200,
+			"value": 200,
+			"sell_value": 200,
+			"size": [
+				1,
+				1
+			],
+			"description": "玉石器物破碎后的较大碎块，颜色温润，带有简单雕琢痕迹，质地细腻，在玉器陪葬区、石俑内部、暗格中掉落，是合成中阶玉饰的核心材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青瓷烟壶",
+			"category": "收集品",
+			"subtype": "器物",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 250,
+			"value": 250,
+			"sell_value": 250,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代中阶官员使用的青瓷烟壶，器型规整，壶身带有简单青釉纹饰，无磕碰破损，工艺优于粗陶烟壶，在侧室贵人陪葬坑、器物柜中掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "完整竹简",
+			"category": "收集品",
+			"subtype": "文书件",
+			"collection_group": "文书典籍类",
+			"quality": "绿",
+			"price": 180,
+			"value": 180,
+			"sell_value": 180,
+			"size": [
+				1,
+				1
+			],
+			"description": "保存完整的单支竹简，字迹清晰，记录简单的祭祀或记事内容，无腐朽破损，在主墓室文书台、暗格中掉落，可用于解锁基础古墓背景信息。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "青铜环扣",
+			"category": "收集品",
+			"subtype": "古金属件",
+			"collection_group": "金属礼器类",
+			"quality": "绿",
+			"price": 160,
+			"value": 160,
+			"sell_value": 160,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代器物、服饰上的青铜环扣，造型完整，锈蚀较轻，表面带有简单花纹，工艺精细，在棺椁周边、服饰陪葬品中掉落，可用于合成基础饰品。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "青瓷油灯",
+			"category": "收集品",
+			"subtype": "器物",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 280,
+			"value": 280,
+			"sell_value": 280,
+			"size": [
+				1,
+				1
+			],
+			"description": "古墓中用于祭祀的青瓷油灯，器型精美，灯身带有青釉纹饰，保存完整，器身无明显泥土附着，在主墓室、祭祀台周边掉落，变现价值高于普通土陶油灯，可临时照明（无实际战斗加成）。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青瓷长条瓶残件",
+			"category": "收集品",
+			"subtype": "古陶器",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 180,
+			"value": 180,
+			"sell_value": 180,
+			"size": [
+				2,
+				1
+			],
+			"description": "青瓷瓶的长条状残件，釉色均匀，带有简单弦纹，锈蚀较轻，保存相对完好，在侧室器物架、暗格中掉落，需占用横向2格背包，可用于合成简易祭祀道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜长条棺钉",
+			"category": "收集品",
+			"subtype": "古金属件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 140,
+			"value": 140,
+			"sell_value": 140,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代皇室棺椁专用青铜长条棺钉，无锈蚀，质地坚硬，造型完整，在主墓室棺椁底部掉落，需占用横向2格背包，可用于合成基础破障工具。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "织锦长条幅",
+			"category": "收集品",
+			"subtype": "织物件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 130,
+			"value": 130,
+			"sell_value": 130,
+			"size": [
+				2,
+				1
+			],
+			"description": "贵族陪葬织锦的长条状完整残幅，色彩清晰，织有祥云纹饰，质地精良，在贵人陪葬坑、棺椁内部掉落，需占用横向2格背包，可用于合成简易防护布条。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "青瓷灯盏",
+			"category": "收集品",
+			"subtype": "器物",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 220,
+			"value": 220,
+			"sell_value": 220,
+			"size": [
+				1,
+				2
+			],
+			"description": "小型青瓷灯盏，器型规整，釉色清亮，保存完整，无破损，在祭祀台、侧室角落掉落，需占用纵向2格背包，可临时照明，变现价值稳定。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "玉饰残件",
+			"category": "收集品",
+			"subtype": "玉石件",
+			"collection_group": "玉器珍宝类",
+			"quality": "绿",
+			"price": 250,
+			"value": 250,
+			"sell_value": 250,
+			"size": [
+				1,
+				2
+			],
+			"description": "完整玉饰的残件，质地温润，带有清晰雕琢痕迹，颜色莹润，在玉器陪葬区、暗格中掉落，需占用纵向2格背包，可用于合成中阶玉饰材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青铜祭祀盘",
+			"category": "收集品",
+			"subtype": "古金属器",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 260,
+			"value": 260,
+			"sell_value": 260,
+			"size": [
+				2,
+				2
+			],
+			"description": "小型青铜祭祀盘，器型规整，盘身刻有简单饕餮纹饰，无破损，锈蚀极轻，在主墓室祭祀台、暗格中掉落，需占用2×2方格背包，可用于合成高阶祭祀道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "织锦挂毯残件",
+			"category": "收集品",
+			"subtype": "织物件",
+			"collection_group": "织物服饰类",
+			"quality": "绿",
+			"price": 240,
+			"value": 240,
+			"sell_value": 240,
+			"size": [
+				2,
+				2
+			],
+			"description": "贵族陪葬织锦挂毯的残件，色彩艳丽，织有瑞兽纹饰，质地精良，保存相对完好，在主墓室、贵人陪葬区掉落，需占用2×2方格背包，可用于合成门派专属服饰材料。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "青釉刻花陶瓶",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1500,
+			"value": 1500,
+			"sell_value": 1500,
+			"size": [
+				2,
+				2
+			],
+			"description": "保存完好的青釉刻花陶瓶，瓶身刻有简单花卉纹饰，釉色均匀，器型端庄，为古代中高阶贵族陪葬品，在侧室器物柜、祭祀台周边掉落，可用于合成高阶祭祀道具，变现价值较高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜棺钉套装",
+			"category": "收集品",
+			"subtype": "古金属件（套装）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1000,
+			"value": 1000,
+			"sell_value": 1000,
+			"size": [
+				1,
+				1
+			],
+			"description": "一套6枚完整的青铜棺钉，无锈蚀，表面刻有简易镇邪纹路，为古代皇室棺椁专用，质地坚硬，在主墓室棺椁底部、暗格中掉落，可用于合成高阶破障工具，也可直接变现。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "织锦残幅",
+			"category": "收集品",
+			"subtype": "织物件（高阶）",
+			"collection_group": "织物服饰类",
+			"quality": "蓝",
+			"price": 1200,
+			"value": 1200,
+			"sell_value": 1200,
+			"size": [
+				1,
+				2
+			],
+			"description": "古代贵族陪葬织锦的完整残幅，质地细腻，色彩虽有褪色但依旧清晰，织有祥云、瑞兽简化纹饰，在贵人陪葬坑、主墓室棺椁内部掉落，可用于合成门派专属防护服饰材料。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "鎏金古铜钱",
+			"category": "收集品",
+			"subtype": "货币类收集品（高阶）",
+			"collection_group": "古币类",
+			"quality": "蓝",
+			"price": 500,
+			"value": 500,
+			"sell_value": 500,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代皇室专用鎏金铜钱，表面鎏金完好，字迹清晰，铸造精美，可直接作为高阶货币使用，也可用于合成稀有道具，仅在主墓室、龙脉密室中掉落，掉落概率较低。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "完整玉料",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2000,
+			"value": 2000,
+			"sell_value": 2000,
+			"size": [
+				1,
+				1
+			],
+			"description": "完整的小块玉石原料，颜色温润，无破损，质地细腻，可直接用于雕琢高阶玉饰，也可作为合成极品玉饰的基础材料，在玉器陪葬区、龙脉宝珠周边暗格中掉落。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "白瓷描金烟壶",
+			"category": "收集品",
+			"subtype": "器物（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 2500,
+			"value": 2500,
+			"sell_value": 2500,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代高官专用白瓷描金烟壶，器型小巧精美，壶身描金纹饰完好，无磕碰破损，工艺精湛，在侧室贵人棺椁旁、器物箱中掉落，变现价值极高，也可作为门派声望道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "竹简残卷",
+			"category": "收集品",
+			"subtype": "文书件（高阶）",
+			"collection_group": "文书典籍类",
+			"quality": "蓝",
+			"price": 1800,
+			"value": 1800,
+			"sell_value": 1800,
+			"size": [
+				1,
+				1
+			],
+			"description": "多支完整竹简组成的残卷，字迹清晰，记录古代祭祀礼仪、风水布局相关内容，无腐朽破损，在主墓室文书台、龙脉密室中掉落，可解锁古墓隐藏地图线索，也可变现。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "青铜纹饰环扣",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1600,
+			"value": 1600,
+			"sell_value": 1600,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代贵族服饰、器物上的青铜环扣，造型精美，表面刻有复杂云雷纹饰，锈蚀极轻，工艺精湛，在主墓室陪葬品、贵人服饰残件中掉落，可用于合成高阶饰品，提升少量角色属性。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "白瓷描金油灯",
+			"category": "收集品",
+			"subtype": "器物（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 2800,
+			"value": 2800,
+			"sell_value": 2800,
+			"size": [
+				2,
+				1
+			],
+			"description": "古墓中用于高阶祭祀的白瓷描金油灯，器型端庄，灯身描金纹饰完整，釉色洁白，保存完好，在主墓室祭祀台、龙脉密室中掉落，可临时照明（微弱提升周边视野，无战斗加成），变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜小鼎",
+			"category": "收集品",
+			"subtype": "古金属器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1700,
+			"value": 1700,
+			"sell_value": 1700,
+			"size": [
+				2,
+				2
+			],
+			"description": "小型青铜礼鼎，器型规整，鼎身刻有简单饕餮纹饰，无破损，为古代祭祀专用小型礼器，在祭祀台、主墓室角落暗格中掉落，可用于合成高阶祭祀道具，解锁门派专属技能线索。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "玉佩挂件",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 1900,
+			"value": 1900,
+			"sell_value": 1900,
+			"size": [
+				1,
+				1
+			],
+			"description": "完整的简易玉佩挂件，质地温润，表面刻有简单平安纹，无破损，可直接佩戴（微弱提升角色防御），也可变现，在玉器陪葬区、暗格中掉落，掉落概率中等。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陶制镇墓兽摆件",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1400,
+			"value": 1400,
+			"sell_value": 1400,
+			"size": [
+				1,
+				1
+			],
+			"description": "小型陶制镇墓兽摆件，造型古朴，线条流畅，为古墓用于镇宅驱邪的陪葬品，无破损，在墓道尽头、侧室墙角暗格中掉落，可用于合成驱邪道具，也可变现。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜剑穗扣",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1300,
+			"value": 1300,
+			"sell_value": 1300,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代青铜剑的剑穗扣，造型精美，表面刻有剑纹，无锈蚀，质地坚硬，在主墓室兵器架、武士陪葬坑中掉落，可用于合成高阶兵器配件，提升少量兵器耐久。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "彩绘陶俑残件",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1600,
+			"value": 1600,
+			"sell_value": 1600,
+			"size": [
+				1,
+				1
+			],
+			"description": "彩绘陶俑的完整躯干或头部残件，色彩虽有褪色但依旧可辨，造型生动，为古代贵族陪葬陶俑，在石俑甬道、主墓室周边掉落，可用于解锁古墓背景故事，变现价值较高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "古玉扳指",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2200,
+			"value": 2200,
+			"sell_value": 2200,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代贵族佩戴的玉扳指，质地细腻，颜色温润，无破损，表面刻有简单纹路，可直接佩戴（微弱提升角色命中），也可变现，仅在主墓室、龙脉密室中掉落，掉落概率较低。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青花缠枝莲瓷瓶",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1800,
+			"value": 1800,
+			"sell_value": 1800,
+			"size": [
+				1,
+				2
+			],
+			"description": "青花工艺瓷瓶，瓶身绘有缠枝莲纹饰，釉色清亮，保存完整，器型偏高，需占用2格背包空间，为古代贵族核心陪葬品，在主墓室器物架、暗格中掉落，可用于合成高阶祭祀摆件，变现价值稳定。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜戈残件",
+			"category": "收集品",
+			"subtype": "古金属器（高阶）",
+			"collection_group": "金属礼器类",
+			"quality": "蓝",
+			"price": 2000,
+			"value": 2000,
+			"sell_value": 2000,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜戈的完整残件，保留戈头与部分戈柄，表面刻有兽纹，锈蚀极轻，质地坚硬，需占用横向2格背包，在武士陪葬坑、兵器库中掉落，可用于合成高阶兵器，提升少量攻击属性。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "云锦残幅",
+			"category": "收集品",
+			"subtype": "织物件（高阶）",
+			"collection_group": "织物服饰类",
+			"quality": "蓝",
+			"price": 2200,
+			"value": 2200,
+			"sell_value": 2200,
+			"size": [
+				2,
+				2
+			],
+			"description": "古代皇室专用云锦残幅，色彩艳丽，织有龙凤简化纹饰，质地精良，需占用2×2方格背包，在主墓室棺椁旁、皇室陪葬区掉落，可用于合成门派专属服饰，提升角色防御属性。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "玉璧挂件",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2500,
+			"value": 2500,
+			"sell_value": 2500,
+			"size": [
+				1,
+				2
+			],
+			"description": "圆形玉璧挂件，质地温润，表面刻有云雷纹，边缘规整无破损，需占用纵向2格背包，在玉器陪葬区、龙脉密室暗格中掉落，可直接佩戴，微弱提升角色气血。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青铜香炉",
+			"category": "收集品",
+			"subtype": "古金属器（高阶）",
+			"collection_group": "金属礼器类",
+			"quality": "蓝",
+			"price": 2800,
+			"value": 2800,
+			"sell_value": 2800,
+			"size": [
+				2,
+				2
+			],
+			"description": "小型青铜香炉，器型端庄，炉身刻有饕餮纹饰，无破损，为古代祭祀核心器物，需占用2×2方格背包，在主墓室祭祀台、龙脉密室中掉落，可用于合成高阶祭祀道具，解锁隐藏祭祀玩法。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "鎏金铜镜",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "金属礼器类",
+			"quality": "蓝",
+			"price": 2900,
+			"value": 2900,
+			"sell_value": 2900,
+			"size": [
+				2,
+				2
+			],
+			"description": "鎏金青铜镜，镜面光滑，边框刻有祥云纹饰，鎏金完好，无破损，需占用2×2方格背包，在主墓室、贵人陪葬坑中掉落，可临时映照周边隐藏机关（无战斗加成），变现价值极高。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "彩绘陶俑半身像",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1600,
+			"value": 1600,
+			"sell_value": 1600,
+			"size": [
+				2,
+				1
+			],
+			"description": "彩绘陶俑的完整半身像，色彩依稀可辨，造型生动，还原古代侍从样貌，需占用横向2格背包，在石俑甬道、侧室陪葬区掉落，可解锁古墓侍从相关背景故事。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "古玉手镯",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2300,
+			"value": 2300,
+			"sell_value": 2300,
+			"size": [
+				1,
+				2
+			],
+			"description": "完整古玉手镯，质地细腻，颜色莹润，表面刻有缠枝纹，无裂纹，需占用纵向2格背包，在贵人陪葬坑、玉器暗格中掉落，可直接佩戴，微弱提升角色闪避率。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青铜车马饰件",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1900,
+			"value": 1900,
+			"sell_value": 1900,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜车马的装饰部件，造型精美，表面刻有车马纹，锈蚀较轻，需占用横向2格背包，在车马陪葬坑、主墓室角落掉落，可用于合成高阶饰品，提升少量角色命中。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "竹简长卷",
+			"category": "收集品",
+			"subtype": "文书件（高阶）",
+			"collection_group": "文书典籍类",
+			"quality": "蓝",
+			"price": 2100,
+			"value": 2100,
+			"sell_value": 2100,
+			"size": [
+				2,
+				2
+			],
+			"description": "多支竹简串联而成的长卷，字迹清晰，记录古墓风水布局、陵主生平相关内容，无腐朽破损，需占用2×2方格背包，仅在龙脉密室、主墓室文书台掉落，可解锁完整古墓背景，合成高阶解谜道具。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "白瓷梅瓶",
+			"category": "收集品",
+			"subtype": "器物（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 3000,
+			"value": 3000,
+			"sell_value": 3000,
+			"size": [
+				1,
+				2
+			],
+			"description": "白瓷梅瓶，瓶身绘有梅花纹饰，釉色洁白，器型修长，保存完整，需占用纵向2格背包，在侧室贵人陪葬区、器物箱中掉落，变现价值极高，可作为门派声望高阶道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜剑鞘残件",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 2400,
+			"value": 2400,
+			"sell_value": 2400,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜剑的剑鞘残件，表面刻有剑纹，锈蚀极轻，质地坚硬，保留完整鞘身轮廓，需占用横向2格背包，在主墓室兵器架、武士陪葬坑深处掉落，可用于合成高阶剑鞘，提升兵器耐久。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "和田玉碎块",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2600,
+			"value": 2600,
+			"sell_value": 2600,
+			"size": [
+				2,
+				2
+			],
+			"description": "和田玉破碎后的较大块料，质地细腻温润，颜色纯正，带有复杂雕琢痕迹，需占用2×2方格背包，仅在龙脉密室、玉器核心陪葬区掉落，是合成极品玉饰的关键材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陶制编钟残件",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1700,
+			"value": 1700,
+			"sell_value": 1700,
+			"size": [
+				1,
+				2
+			],
+			"description": "陶制编钟的完整残件，造型规整，表面刻有纹饰，敲击可发出清脆声响，需占用纵向2格背包，在祭祀台、主墓室角落掉落，可用于合成高阶祭祀乐器，辅助解锁隐藏密室。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "鎏金棺饰",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 18000,
+			"value": 18000,
+			"sell_value": 18000,
+			"size": [
+				1,
+				1
+			],
+			"description": "陵主棺椁专用鎏金饰件，表面刻有龙纹，鎏金完好无脱落，工艺精湛，在主墓室棺椁顶部暗格中掉落，可用于合成高阶棺饰道具，也可直接变现，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "皇室青铜棺环",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 17500,
+			"value": 17500,
+			"sell_value": 17500,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室陵寝棺椁专用青铜环，表面鎏金镶玉，刻有祥云纹饰，无锈蚀，质地坚硬，在主墓室棺椁两侧掉落，可用于合成皇室专属道具，提升少量角色防御属性。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "和田玉玉佩",
+			"category": "收集品",
+			"subtype": "玉石件（极品）",
+			"collection_group": "玉器珍宝类",
+			"quality": "紫",
+			"price": 19000,
+			"value": 19000,
+			"sell_value": 19000,
+			"size": [
+				1,
+				1
+			],
+			"description": "完整和田玉玉佩，质地温润莹白，表面刻有龙凤纹饰，无裂纹，在玉器陪葬区核心暗格中掉落，可直接佩戴，提升角色气血与防御，变现价值极高。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "风水秘卷",
+			"category": "收集品",
+			"subtype": "文书件（极品）",
+			"collection_group": "文书典籍类",
+			"quality": "紫",
+			"price": 18500,
+			"value": 18500,
+			"sell_value": 18500,
+			"size": [
+				1,
+				1
+			],
+			"description": "记录古墓风水布局与机关破解方法的秘卷，字迹清晰，保存完整，在龙脉密室文书台掉落，可解锁隐藏地图，辅助破解古墓核心机关，也可变现。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "鎏金白瓷灯",
+			"category": "收集品",
+			"subtype": "器物（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 17000,
+			"value": 17000,
+			"sell_value": 17000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室祭祀专用鎏金白瓷灯，灯身描金绘龙纹，釉色洁白，保存完好，在主墓室祭祀台掉落，可长期照明，提升周边视野范围，变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "皇室云锦残幅",
+			"category": "收集品",
+			"subtype": "织物件（极品）",
+			"collection_group": "织物服饰类",
+			"quality": "紫",
+			"price": 19500,
+			"value": 19500,
+			"sell_value": 19500,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室专属云锦残幅，色彩艳丽，织有龙凤呈祥纹饰，质地精良，在皇室陪葬坑中掉落，可用于合成门派专属高阶服饰，提升角色多项属性。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "金饼",
+			"category": "收集品",
+			"subtype": "货币类收集品（极品）",
+			"collection_group": "古币类",
+			"quality": "紫",
+			"price": 16000,
+			"value": 16000,
+			"sell_value": 16000,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代皇室流通金饼，纯度极高，造型规整，刻有皇室印记，仅在龙脉密室、主墓室暗格中掉落，可直接作为高阶货币使用，也可合成极品道具。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "青铜鎏金小鼎",
+			"category": "收集品",
+			"subtype": "古金属器（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 18800,
+			"value": 18800,
+			"sell_value": 18800,
+			"size": [
+				1,
+				1
+			],
+			"description": "小型青铜鎏金礼鼎，鼎身刻有饕餮纹，鎏金均匀，无破损，在祭祀台核心位置掉落，可用于合成高阶祭祀道具，解锁门派专属祭祀玩法。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "龙纹青铜剑穗",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 17200,
+			"value": 17200,
+			"sell_value": 17200,
+			"size": [
+				2,
+				1
+			],
+			"description": "皇室佩剑专用龙纹剑穗，青铜打造，表面鎏金，刻有龙纹，需占用横向2格背包，在武士陪葬坑深处掉落，可用于合成高阶剑穗，提升角色命中与攻击。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "青铜鎏金剑",
+			"category": "收集品",
+			"subtype": "古金属器（极品）",
+			"collection_group": "金属礼器类",
+			"quality": "紫",
+			"price": 20000,
+			"value": 20000,
+			"sell_value": 20000,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜鎏金剑残件，保留完整剑刃，表面鎏金完好，刻有龙纹，质地坚硬，需占用横向2格背包，在兵器库核心区域掉落，可用于合成高阶兵器，提升大量攻击属性。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "彩绘陶俑全身像",
+			"category": "收集品",
+			"subtype": "古陶器（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 16800,
+			"value": 16800,
+			"sell_value": 16800,
+			"size": [
+				2,
+				1
+			],
+			"description": "完整彩绘陶俑全身像，色彩鲜艳，造型生动，还原皇室侍从样貌，需占用横向2格背包，在石俑甬道核心暗格中掉落，可解锁完整古墓侍从背景，变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "鎏金玉璧",
+			"category": "收集品",
+			"subtype": "玉石件（极品）",
+			"collection_group": "玉器珍宝类",
+			"quality": "紫",
+			"price": 19200,
+			"value": 19200,
+			"sell_value": 19200,
+			"size": [
+				1,
+				2
+			],
+			"description": "圆形鎏金玉璧，和田玉质地，表面鎏金镶宝石，刻有云雷纹，需占用纵向2格背包，在玉器陪葬区核心位置掉落，可直接佩戴，提升角色气血与闪避，也可变现。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陵主手记",
+			"category": "收集品",
+			"subtype": "文书件（极品）",
+			"collection_group": "文书典籍类",
+			"quality": "紫",
+			"price": 18200,
+			"value": 18200,
+			"sell_value": 18200,
+			"size": [
+				1,
+				2
+			],
+			"description": "陵主生前手记，记录陵寝布局与陪葬品位置，字迹清晰，保存完整，需占用纵向2格背包，在主墓室棺椁内部掉落，可解锁隐藏物资点，辅助快速摸金。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "皇室织锦挂毯",
+			"category": "收集品",
+			"subtype": "织物件（极品）",
+			"collection_group": "织物服饰类",
+			"quality": "紫",
+			"price": 19800,
+			"value": 19800,
+			"sell_value": 19800,
+			"size": [
+				1,
+				2
+			],
+			"description": "皇室专用织锦挂毯，完整残幅，织有龙凤纹饰，色彩艳丽，质地精良，需占用纵向2格背包，在皇室陪葬区暗格中掉落，可用于合成高阶防护服饰，提升角色防御与气血。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "鎏金青铜鼎",
+			"category": "收集品",
+			"subtype": "古金属器（极品）",
+			"collection_group": "金属礼器类",
+			"quality": "紫",
+			"price": 21000,
+			"value": 21000,
+			"sell_value": 21000,
+			"size": [
+				2,
+				2
+			],
+			"description": "中型鎏金青铜鼎，鼎身刻有饕餮纹与龙纹，鎏金完好，无破损，需占用2×2方格背包，在祭祀台核心暗格中掉落，可用于合成极品祭祀道具，解锁古墓核心机关。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "官窑青花瓶",
+			"category": "收集品",
+			"subtype": "古陶器（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 20500,
+			"value": 20500,
+			"sell_value": 20500,
+			"size": [
+				2,
+				2
+			],
+			"description": "皇室官窑青花瓶，瓶身绘有缠枝莲龙纹，釉色清亮，保存完整，需占用2×2方格背包，在主墓室器物架核心位置掉落，变现价值极高，可作为门派声望顶级道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "龙凤玉扳指",
+			"category": "收集品",
+			"subtype": "玉石件（极品）",
+			"collection_group": "玉器珍宝类",
+			"quality": "紫",
+			"price": 22000,
+			"value": 22000,
+			"sell_value": 22000,
+			"size": [
+				2,
+				3
+			],
+			"description": "皇室专属龙凤玉扳指，和田羊脂玉质地，表面刻有龙凤呈祥纹饰，镶嵌宝石，需占用2×3方格背包，仅在龙脉密室核心暗格中掉落，可直接佩戴，大幅提升角色命中与攻击，稀有度极高。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "鎏金车马饰套装",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 21500,
+			"value": 21500,
+			"sell_value": 21500,
+			"size": [
+				3,
+				2
+			],
+			"description": "皇室车马专用鎏金饰件套装，包含车马辕饰、车轴饰共3件，表面刻有龙纹，鎏金完好，需占用3×2方格背包，在车马陪葬坑核心区域掉落，可用于合成极品车马道具，提升小队移动速度，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "纯金棺饰",
+			"category": "收集品",
+			"subtype": "古金属件（至尊）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "金",
+			"price": 180000,
+			"value": 180000,
+			"sell_value": 180000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室陵主棺椁专属纯金饰件，表面镂空雕刻龙凤纹，纯金打造无杂质，工艺极致精湛，仅在主墓室棺椁核心暗格中掉落，可用于合成至尊棺饰道具，变现价值堪称顶级，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "羊脂玉龙凤玉佩",
+			"category": "收集品",
+			"subtype": "玉石件（至尊）",
+			"collection_group": "玉器珍宝类",
+			"quality": "金",
+			"price": 190000,
+			"value": 190000,
+			"sell_value": 190000,
+			"size": [
+				1,
+				1
+			],
+			"description": "顶级羊脂玉打造的龙凤玉佩，质地莹白如脂，表面浮雕龙凤呈祥纹饰，镶嵌细小红宝石，无任何裂纹，在玉器陪葬区至尊暗格中掉落，可直接佩戴，大幅提升角色气血、防御与闪避，稀有度拉满。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "皇室风水秘卷",
+			"category": "收集品",
+			"subtype": "文书件（至尊）",
+			"collection_group": "文书典籍类",
+			"quality": "金",
+			"price": 185000,
+			"value": 185000,
+			"sell_value": 185000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室专属风水秘卷，记录天下古墓风水布局与核心机关破解之法，字迹工整，鎏金装帧，保存完好，仅在龙脉密室核心文书台掉落，可解锁所有隐藏地图，直接破解古墓终极机关，价值连城。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "纯金白瓷灯",
+			"category": "收集品",
+			"subtype": "器物（至尊）",
+			"collection_group": "墓室器物类",
+			"quality": "金",
+			"price": 170000,
+			"value": 170000,
+			"sell_value": 170000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室至尊祭祀专用纯金白瓷灯，灯身鎏金绘龙凤纹，釉色洁白如玉，纯金灯座镶嵌宝石，在主墓室祭祀台核心位置掉落，可永久照明，大幅提升周边视野，同时附带微弱驱邪效果，变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "鎏金云锦挂毯",
+			"category": "收集品",
+			"subtype": "织物件（至尊）",
+			"collection_group": "织物服饰类",
+			"quality": "金",
+			"price": 195000,
+			"value": 195000,
+			"sell_value": 195000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室至尊鎏金云锦挂毯残幅，色彩绚丽，织有龙凤呈祥全景纹饰，表面鎏金点缀，质地极致精良，在皇室陪葬坑核心暗格中掉落，可用于合成门派至尊防护服饰，提升角色所有基础属性。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "纯金饼",
+			"category": "收集品",
+			"subtype": "货币类收集品（至尊）",
+			"collection_group": "古币类",
+			"quality": "金",
+			"price": 160000,
+			"value": 160000,
+			"sell_value": 160000,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代皇室至尊纯金饼，纯度接近百分百，造型规整，刻有皇室专属图腾，仅在龙脉密室最深处、主墓室棺椁内部暗格中掉落，可直接作为顶级货币使用，也是合成终极道具的核心材料。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "纯金鎏金小鼎",
+			"category": "收集品",
+			"subtype": "古金属器（至尊）",
+			"collection_group": "墓室器物类",
+			"quality": "金",
+			"price": 188000,
+			"value": 188000,
+			"sell_value": 188000,
+			"size": [
+				2,
+				1
+			],
+			"description": "小型纯金鎏金礼鼎，鼎身镂空雕刻饕餮纹与龙纹，纯金打造，鎏金均匀，无任何破损，需占用横向2格背包，在祭祀台至尊暗格中掉落，可用于合成至尊祭祀道具，解锁门派终极祭祀玩法。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "纯金鎏金剑",
+			"category": "收集品",
+			"subtype": "古金属器（至尊）",
+			"collection_group": "金属礼器类",
+			"quality": "金",
+			"price": 200000,
+			"value": 200000,
+			"sell_value": 200000,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代至尊纯金鎏金剑残件，保留完整剑刃与剑柄，纯金打造，表面鎏金完好，刻有龙凤纹，质地坚硬无比，需占用横向2格背包，在兵器库最深处掉落，可用于合成终极兵器，大幅提升角色攻击与命中。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "纯金镶玉璧",
+			"category": "收集品",
+			"subtype": "玉石件（至尊）",
+			"collection_group": "玉器珍宝类",
+			"quality": "金",
+			"price": 192000,
+			"value": 192000,
+			"sell_value": 192000,
+			"size": [
+				1,
+				2
+			],
+			"description": "圆形纯金镶玉璧，顶级和田羊脂玉为底，边缘纯金镶嵌，表面刻有云雷纹与龙凤纹，镶嵌多颗宝石，需占用纵向2格背包，在玉器陪葬区核心至尊位置掉落，可直接佩戴，大幅提升角色气血、闪避与防御，变现价值顶级。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陵主亲笔手记",
+			"category": "收集品",
+			"subtype": "文书件（至尊）",
+			"collection_group": "文书典籍类",
+			"quality": "金",
+			"price": 182000,
+			"value": 182000,
+			"sell_value": 182000,
+			"size": [
+				1,
+				2
+			],
+			"description": "陵主生前亲笔书写的手记，记录陵寝所有秘密、陪葬品终极位置与机关核心解法，字迹清晰，鎏金装帧，需占用纵向2格背包，在主墓室棺椁最内侧掉落，可解锁所有隐藏物资点与终极古墓背景，辅助快速通关。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "纯金青铜鼎",
+			"category": "收集品",
+			"subtype": "古金属器（至尊）",
+			"collection_group": "金属礼器类",
+			"quality": "金",
+			"price": 210000,
+			"value": 210000,
+			"sell_value": 210000,
+			"size": [
+				2,
+				2
+			],
+			"description": "中型纯金青铜鼎，鼎身浮雕饕餮纹与龙凤纹，纯金打造，无任何破损，工艺极致精湛，需占用2×2方格背包，在祭祀台最核心暗格中掉落，可用于合成终极祭祀道具，解锁古墓终极机关，稀有度极高。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "御窑青花瓶",
+			"category": "收集品",
+			"subtype": "古陶器（至尊）",
+			"collection_group": "墓室器物类",
+			"quality": "金",
+			"price": 205000,
+			"value": 205000,
+			"sell_value": 205000,
+			"size": [
+				2,
+				2
+			],
+			"description": "皇室御窑专属青花瓶，瓶身绘有龙凤缠枝莲全景纹饰，釉色清亮莹润，保存完整无瑕疵，需占用2×2方格背包，在主墓室器物架最核心位置掉落，变现价值堪称顶级，可作为门派声望终极道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "赤金镶宝石玉扳指",
+			"category": "收集品",
+			"subtype": "玉石件（至尊）",
+			"collection_group": "玉器珍宝类",
+			"quality": "金",
+			"price": 220000,
+			"value": 220000,
+			"sell_value": 220000,
+			"size": [
+				2,
+				3
+			],
+			"description": "皇室至尊赤金镶宝石玉扳指，顶级和田羊脂玉为底，外层赤金包裹，镶嵌一颗大颗红宝石与多颗蓝宝石，表面刻有龙凤呈祥纹饰，需占用2×3方格背包，仅在龙脉密室终极暗格中掉落，可直接佩戴，极致提升角色命中、攻击与暴击，为金色稀有物品。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "纯金车马饰套装",
+			"category": "收集品",
+			"subtype": "古金属件（至尊）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "金",
+			"price": 215000,
+			"value": 215000,
+			"sell_value": 215000,
+			"size": [
+				3,
+				2
+			],
+			"description": "皇室至尊纯金车马饰套装，包含车马辕饰、车轴饰、车盖饰共5件，纯金打造，表面雕刻龙凤纹，鎏金点缀，需占用3×2方格背包，在车马陪葬坑最核心区域掉落，可用于合成终极车马道具，大幅提升小队移动速度与防御，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "赤金棺椁至尊饰",
+			"category": "收集品",
+			"subtype": "古金属件（终极）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室陵主棺椁终极专属赤金饰件，赤金打造，镶嵌顶级红宝石与和田玉，表面镂空雕刻龙凤呈祥全景纹饰，工艺登峰造极，仅在主墓室棺椁终极暗格中掉落，可合成终极棺饰道具，变现价值至高无上，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "龙脉镇邪佩",
+			"category": "收集品",
+			"subtype": "玉石件（终极）",
+			"collection_group": "玉器珍宝类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "龙脉核心孕育的镇邪玉佩，顶级和田羊脂玉打造，镶嵌赤金与红宝石，散发浓郁龙脉气息，表面刻有上古镇邪纹饰，仅在龙脉密室终极区域掉落，佩戴可大幅提升角色所有基础属性，附带驱邪效果，稀有度拉满。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "上古风水秘卷",
+			"category": "收集品",
+			"subtype": "文书件（终极）",
+			"collection_group": "文书典籍类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "上古传承的风水秘卷，记录天下龙脉古墓布局与终极机关破解之法，竹简鎏金镶玉，字迹清晰无残缺，仅在龙脉密室核心文书台终极位置掉落，可解锁所有地图终极隐藏区域，直接破解古墓所有机关。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "赤金鎏金祭祀灯",
+			"category": "收集品",
+			"subtype": "器物（终极）",
+			"collection_group": "墓室器物类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "终极祭祀专用赤金鎏金灯，灯身赤金打造，鎏金均匀，镶嵌多颗宝石，灯芯为上古灵草纤维，可永久照明，大幅提升周边视野，附带强力驱邪效果，可驱散古墓所有邪祟，仅在祭祀台终极暗格中掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "皇室鎏金织锦龙旗",
+			"category": "收集品",
+			"subtype": "织物件（终极）",
+			"collection_group": "织物服饰类",
+			"quality": "红",
+			"price": 1400000,
+			"value": 1400000,
+			"sell_value": 1400000,
+			"size": [
+				1,
+				2
+			],
+			"description": "皇室专属鎏金织锦龙旗，完整无破损，旗面织有五爪金龙纹饰，边缘赤金镶边，质地精良，色彩艳丽，需占用纵向2格背包（单格均价700000铜钱），仅在皇室陪葬坑终极暗格中掉落，佩戴可大幅提升角色所有属性，附带小队增益效果。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "上古青铜赤金剑",
+			"category": "收集品",
+			"subtype": "古金属器（终极）",
+			"collection_group": "金属礼器类",
+			"quality": "红",
+			"price": 1400000,
+			"value": 1400000,
+			"sell_value": 1400000,
+			"size": [
+				2,
+				1
+			],
+			"description": "上古传承青铜赤金剑，青铜为身、赤金为刃，表面刻有上古龙纹，质地坚硬无比，保留完整剑身，需占用横向2格背包（单格均价700000铜钱），仅在兵器库终极深处掉落，可合成终极兵器，极致提升角色攻击、命中与暴击。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "至尊纯金青铜鼎",
+			"category": "收集品",
+			"subtype": "古金属器（终极）",
+			"collection_group": "金属礼器类",
+			"quality": "红",
+			"price": 2400000,
+			"value": 2400000,
+			"sell_value": 2400000,
+			"size": [
+				2,
+				2
+			],
+			"description": "终极祭祀专用至尊纯金青铜鼎，纯金打造，鼎身浮雕上古饕餮纹与龙凤纹，镶嵌多颗宝石，无任何破损，需占用2×2方格背包（单格均价600000铜钱），仅在祭祀台终极核心暗格中掉落，可合成终极祭祀道具，解锁古墓终极玩法。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "御窑孤品青花龙瓶",
+			"category": "收集品",
+			"subtype": "古陶器（终极）",
+			"collection_group": "墓室器物类",
+			"quality": "红",
+			"price": 2400000,
+			"value": 2400000,
+			"sell_value": 2400000,
+			"size": [
+				2,
+				2
+			],
+			"description": "皇室御窑孤品青花龙瓶，瓶身绘有五爪金龙与缠枝莲纹饰，釉色莹润如玉，保存完整无瑕疵，需占用2×2方格背包（单格均价600000铜钱），仅在主墓室器物架终极位置掉落，变现价值堪称终极，可作为门派声望至尊道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "龙脉至尊玉璧",
+			"category": "收集品",
+			"subtype": "玉石件（终极）",
+			"collection_group": "玉器珍宝类",
+			"quality": "红",
+			"price": 4800000,
+			"value": 4800000,
+			"sell_value": 4800000,
+			"size": [
+				2,
+				3
+			],
+			"description": "龙脉核心专属至尊玉璧，顶级羊脂玉为底，赤金镶边，镶嵌多颗珍稀宝石，表面刻有上古龙脉图腾，散发极强龙脉气息，需占用2×3方格背包（单格均价800000铜钱），仅在龙脉密室最深处掉落，佩戴可大幅提升角色所有属性，附带群体防护效果。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "纯金车马仪仗套装",
+			"category": "收集品",
+			"subtype": "古金属件（终极）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "红",
+			"price": 480000,
+			"value": 480000,
+			"sell_value": 480000,
+			"size": [
+				3,
+				2
+			],
+			"description": "皇室终极纯金车马仪仗套装，包含车马辕饰、车轴饰、车盖饰等6件，纯金打造，表面雕刻龙凤纹，需占用3×2方格背包（单格均价80000铜钱），仅在车马陪葬坑终极核心区域掉落，可合成终极车马道具，大幅提升小队移动速度与群体防御。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "龙脉核心玉印",
+			"category": "收集品",
+			"subtype": "玉石件（终极）",
+			"collection_group": "玉器珍宝类",
+			"quality": "红",
+			"price": 7200000,
+			"value": 7200000,
+			"sell_value": 7200000,
+			"size": [
+				3,
+				3
+			],
+			"description": "上古陵主专属龙脉核心玉印，顶级羊脂玉打造，印面刻有陵主专属图腾与上古文字，赤金镶边，镶嵌一颗顶级红宝石，需占用3×3方格背包（单格均价800000铜钱），仅在主墓室棺椁终极内侧掉落，佩戴可解锁角色终极技能，提升所有属性至顶级，可解锁古墓终极区域。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "上古陵主手记（全卷）",
+			"category": "收集品",
+			"subtype": "文书件（终极）",
+			"collection_group": "文书典籍类",
+			"quality": "红",
+			"price": 7200000,
+			"value": 7200000,
+			"sell_value": 7200000,
+			"size": [
+				3,
+				3
+			],
+			"description": "上古陵主亲笔书写的完整手记，记录所有古墓秘密、龙脉分布与终极宝藏位置，竹简鎏金镶玉，装帧极致精美，需占用3×3方格背包（单格均价800000铜钱），仅在主墓室棺椁终极内侧掉落，可解锁游戏终极剧情与隐藏结局。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		}
+	],
+	"enemy_rewards": [
+		{
+			"name": "残破陶片",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 15,
+			"value": 15,
+			"sell_value": 15,
+			"size": [
+				1,
+				1
+			],
+			"description": "古墓陪葬陶罐的破碎残片，质地粗糙，无完整纹饰，仅能作为基础废品变现，在墓道角落、碎石堆中大概率掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "锈蚀铁钉",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 10,
+			"value": 10,
+			"sell_value": 10,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代棺木、墓门固定用的铁钉，长期埋于地下已严重锈蚀，质地脆弱易断，所有古墓场景均有掉落，无其他用途。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "旧布残片",
+			"category": "收集品",
+			"subtype": "织物残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 12,
+			"value": 12,
+			"sell_value": 12,
+			"size": [
+				1,
+				1
+			],
+			"description": "陪葬衣物、棺布的破碎残片，颜色暗沉、质地腐朽，部分残片带有模糊的麻布纹理，在棺椁周边、陪葬坑中易找到。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "普通古铜钱",
+			"category": "收集品",
+			"subtype": "货币类收集品",
+			"collection_group": "古币类",
+			"quality": "白",
+			"price": 5,
+			"value": 5,
+			"sell_value": 5,
+			"size": [
+				1,
+				1
+			],
+			"description": "最基础的古代流通铜钱，字迹模糊，边缘磨损严重，可能是盗墓者遗留或陪葬品，可直接作为游戏内基础货币使用，全地图随机掉落。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "碎石玉屑",
+			"category": "收集品",
+			"subtype": "玉石残件",
+			"collection_group": "玉器珍宝类",
+			"quality": "白",
+			"price": 20,
+			"value": 20,
+			"sell_value": 20,
+			"size": [
+				1,
+				1
+			],
+			"description": "玉石器物破碎后产生的细小碎屑，颜色暗淡，无任何雕琢痕迹，在玉器陪葬区、石俑破碎处大概率掉落，可用于合成基础玉饰材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "粗陶烟壶",
+			"category": "收集品",
+			"subtype": "简易器物",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 25,
+			"value": 25,
+			"sell_value": 25,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代平民或低阶官员使用的粗陶烟壶，无纹饰，器型简陋，部分有磕碰痕迹，多在墓道侧室、侍从陪葬坑中掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "残破竹简",
+			"category": "收集品",
+			"subtype": "文书残件",
+			"collection_group": "文书典籍类",
+			"quality": "白",
+			"price": 18,
+			"value": 18,
+			"sell_value": 18,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代竹简的破碎片段，字迹模糊不清，多为普通记事内容，长期受潮已部分腐朽，仅能变现，在主墓室角落、文书陪葬区掉落。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "锈蚀铜环",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "金属礼器类",
+			"quality": "白",
+			"price": 16,
+			"value": 16,
+			"sell_value": 16,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代棺木、器物上的装饰铜环，锈蚀严重，无完整造型，部分可看到简单的圆形纹路，在棺椁周边、废弃器物堆中易找到。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "土陶油灯",
+			"category": "收集品",
+			"subtype": "简易器物",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 28,
+			"value": 28,
+			"sell_value": 28,
+			"size": [
+				1,
+				1
+			],
+			"description": "古墓中用于照明的简易土陶油灯，无纹饰，灯芯已腐朽，器身有少量泥土附着，多在墓道、侧室的墙角处掉落，变现价值略高于普通残件。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "长条陶片",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 18,
+			"value": 18,
+			"sell_value": 18,
+			"size": [
+				2,
+				1
+			],
+			"description": "古墓陶罐破碎后的长条状残片，质地粗糙，带有模糊弦纹，在墓道碎石堆、侧室角落掉落，仅能作为基础废品变现，体积偏长需占用横向2格背包。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "粗铁棺钉",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 14,
+			"value": 14,
+			"sell_value": 14,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代普通棺木用粗铁棺钉，锈蚀严重，质地偏软，保留长条造型，在棺椁周边、墓门缝隙掉落，需占用横向2格背包，无其他用途，仅可变现。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "麻布长条",
+			"category": "收集品",
+			"subtype": "织物残件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "白",
+			"price": 13,
+			"value": 13,
+			"sell_value": 13,
+			"size": [
+				2,
+				1
+			],
+			"description": "陪葬衣物的长条状残片，质地腐朽，可看到简单麻布纹理，在侍从陪葬坑、棺椁外侧掉落，需占用横向2格背包，仅能变现。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "陶制灯座残件",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 22,
+			"value": 22,
+			"sell_value": 22,
+			"size": [
+				1,
+				2
+			],
+			"description": "土陶油灯的灯座残件，质地粗糙，无纹饰，体积偏高，需占用纵向2格背包，在墓道墙角、祭祀台周边掉落，仅能变现。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "玉渣团",
+			"category": "收集品",
+			"subtype": "玉石残件",
+			"collection_group": "玉器珍宝类",
+			"quality": "白",
+			"price": 25,
+			"value": 25,
+			"sell_value": 25,
+			"size": [
+				1,
+				2
+			],
+			"description": "玉石破碎后的细小碎渣凝结团，颜色暗淡，无雕琢痕迹，质地粗糙，在玉器陪葬区角落掉落，需占用纵向2格背包，仅可变现。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陶制祭祀盘残件",
+			"category": "收集品",
+			"subtype": "古陶器残件",
+			"collection_group": "墓室器物类",
+			"quality": "白",
+			"price": 26,
+			"value": 26,
+			"sell_value": 26,
+			"size": [
+				2,
+				2
+			],
+			"description": "土陶祭祀盘的破碎残件，质地粗糙，带有简单祭祀纹饰，体积较大，需占用2×2方格背包，在祭祀台周边、主墓室角落掉落，仅能变现。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "锈蚀铜片堆",
+			"category": "收集品",
+			"subtype": "古金属残件",
+			"collection_group": "金属礼器类",
+			"quality": "白",
+			"price": 24,
+			"value": 24,
+			"sell_value": 24,
+			"size": [
+				2,
+				2
+			],
+			"description": "多片锈蚀铜片的堆积件，无完整造型，锈蚀严重，质地脆弱，在器物堆、碎石堆中掉落，需占用2×2方格背包，仅可变现。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "完整陶碗",
+			"category": "收集品",
+			"subtype": "古陶器",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 150,
+			"value": 150,
+			"sell_value": 150,
+			"size": [
+				1,
+				1
+			],
+			"description": "保存完整的古代陪葬陶碗，质地规整，碗身带有简单弦纹，无破损，变现价值稳定，在侧室陪葬台、器物架上大概率掉落，可用于合成简易祭祀道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜铁钉",
+			"category": "收集品",
+			"subtype": "古金属件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 100,
+			"value": 100,
+			"sell_value": 100,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代棺椁专用青铜铁钉，锈蚀较轻，质地坚硬，保留完整造型，比普通铁钉更具价值，在主墓室棺椁周边、墓门连接处掉落，可用于合成基础破障工具。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "麻布残幅",
+			"category": "收集品",
+			"subtype": "织物件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 120,
+			"value": 120,
+			"sell_value": 120,
+			"size": [
+				1,
+				1
+			],
+			"description": "陪葬衣物的完整残幅，质地相对完好，可清晰看到麻布纹理，部分带有简单染色痕迹，在侍从陪葬坑、棺椁内部掉落，可用于合成简易防护布条。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "制式古铜钱",
+			"category": "收集品",
+			"subtype": "货币类收集品",
+			"collection_group": "古币类",
+			"quality": "绿",
+			"price": 50,
+			"value": 50,
+			"sell_value": 50,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代官方制式流通铜钱，字迹清晰，边缘磨损较轻，铸造规整，可直接作为基础货币使用，也可用于合成高阶货币，在主墓室、文书陪葬区掉落概率较高。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "玉料碎块",
+			"category": "收集品",
+			"subtype": "玉石件",
+			"collection_group": "玉器珍宝类",
+			"quality": "绿",
+			"price": 200,
+			"value": 200,
+			"sell_value": 200,
+			"size": [
+				1,
+				1
+			],
+			"description": "玉石器物破碎后的较大碎块，颜色温润，带有简单雕琢痕迹，质地细腻，在玉器陪葬区、石俑内部、暗格中掉落，是合成中阶玉饰的核心材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青瓷烟壶",
+			"category": "收集品",
+			"subtype": "器物",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 250,
+			"value": 250,
+			"sell_value": 250,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代中阶官员使用的青瓷烟壶，器型规整，壶身带有简单青釉纹饰，无磕碰破损，工艺优于粗陶烟壶，在侧室贵人陪葬坑、器物柜中掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "完整竹简",
+			"category": "收集品",
+			"subtype": "文书件",
+			"collection_group": "文书典籍类",
+			"quality": "绿",
+			"price": 180,
+			"value": 180,
+			"sell_value": 180,
+			"size": [
+				1,
+				1
+			],
+			"description": "保存完整的单支竹简，字迹清晰，记录简单的祭祀或记事内容，无腐朽破损，在主墓室文书台、暗格中掉落，可用于解锁基础古墓背景信息。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "青铜环扣",
+			"category": "收集品",
+			"subtype": "古金属件",
+			"collection_group": "金属礼器类",
+			"quality": "绿",
+			"price": 160,
+			"value": 160,
+			"sell_value": 160,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代器物、服饰上的青铜环扣，造型完整，锈蚀较轻，表面带有简单花纹，工艺精细，在棺椁周边、服饰陪葬品中掉落，可用于合成基础饰品。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "青瓷油灯",
+			"category": "收集品",
+			"subtype": "器物",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 280,
+			"value": 280,
+			"sell_value": 280,
+			"size": [
+				1,
+				1
+			],
+			"description": "古墓中用于祭祀的青瓷油灯，器型精美，灯身带有青釉纹饰，保存完整，器身无明显泥土附着，在主墓室、祭祀台周边掉落，变现价值高于普通土陶油灯，可临时照明（无实际战斗加成）。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青瓷长条瓶残件",
+			"category": "收集品",
+			"subtype": "古陶器",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 180,
+			"value": 180,
+			"sell_value": 180,
+			"size": [
+				2,
+				1
+			],
+			"description": "青瓷瓶的长条状残件，釉色均匀，带有简单弦纹，锈蚀较轻，保存相对完好，在侧室器物架、暗格中掉落，需占用横向2格背包，可用于合成简易祭祀道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜长条棺钉",
+			"category": "收集品",
+			"subtype": "古金属件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 140,
+			"value": 140,
+			"sell_value": 140,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代皇室棺椁专用青铜长条棺钉，无锈蚀，质地坚硬，造型完整，在主墓室棺椁底部掉落，需占用横向2格背包，可用于合成基础破障工具。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "织锦长条幅",
+			"category": "收集品",
+			"subtype": "织物件",
+			"collection_group": "棺椁陪葬类",
+			"quality": "绿",
+			"price": 130,
+			"value": 130,
+			"sell_value": 130,
+			"size": [
+				2,
+				1
+			],
+			"description": "贵族陪葬织锦的长条状完整残幅，色彩清晰，织有祥云纹饰，质地精良，在贵人陪葬坑、棺椁内部掉落，需占用横向2格背包，可用于合成简易防护布条。",
+			"collection_groups": [
+				"棺椁陪葬类",
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "青瓷灯盏",
+			"category": "收集品",
+			"subtype": "器物",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 220,
+			"value": 220,
+			"sell_value": 220,
+			"size": [
+				1,
+				2
+			],
+			"description": "小型青瓷灯盏，器型规整，釉色清亮，保存完整，无破损，在祭祀台、侧室角落掉落，需占用纵向2格背包，可临时照明，变现价值稳定。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "玉饰残件",
+			"category": "收集品",
+			"subtype": "玉石件",
+			"collection_group": "玉器珍宝类",
+			"quality": "绿",
+			"price": 250,
+			"value": 250,
+			"sell_value": 250,
+			"size": [
+				1,
+				2
+			],
+			"description": "完整玉饰的残件，质地温润，带有清晰雕琢痕迹，颜色莹润，在玉器陪葬区、暗格中掉落，需占用纵向2格背包，可用于合成中阶玉饰材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青铜祭祀盘",
+			"category": "收集品",
+			"subtype": "古金属器",
+			"collection_group": "墓室器物类",
+			"quality": "绿",
+			"price": 260,
+			"value": 260,
+			"sell_value": 260,
+			"size": [
+				2,
+				2
+			],
+			"description": "小型青铜祭祀盘，器型规整，盘身刻有简单饕餮纹饰，无破损，锈蚀极轻，在主墓室祭祀台、暗格中掉落，需占用2×2方格背包，可用于合成高阶祭祀道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "织锦挂毯残件",
+			"category": "收集品",
+			"subtype": "织物件",
+			"collection_group": "织物服饰类",
+			"quality": "绿",
+			"price": 240,
+			"value": 240,
+			"sell_value": 240,
+			"size": [
+				2,
+				2
+			],
+			"description": "贵族陪葬织锦挂毯的残件，色彩艳丽，织有瑞兽纹饰，质地精良，保存相对完好，在主墓室、贵人陪葬区掉落，需占用2×2方格背包，可用于合成门派专属服饰材料。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "青釉刻花陶瓶",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1500,
+			"value": 1500,
+			"sell_value": 1500,
+			"size": [
+				2,
+				2
+			],
+			"description": "保存完好的青釉刻花陶瓶，瓶身刻有简单花卉纹饰，釉色均匀，器型端庄，为古代中高阶贵族陪葬品，在侧室器物柜、祭祀台周边掉落，可用于合成高阶祭祀道具，变现价值较高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜棺钉套装",
+			"category": "收集品",
+			"subtype": "古金属件（套装）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1000,
+			"value": 1000,
+			"sell_value": 1000,
+			"size": [
+				1,
+				1
+			],
+			"description": "一套6枚完整的青铜棺钉，无锈蚀，表面刻有简易镇邪纹路，为古代皇室棺椁专用，质地坚硬，在主墓室棺椁底部、暗格中掉落，可用于合成高阶破障工具，也可直接变现。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "织锦残幅",
+			"category": "收集品",
+			"subtype": "织物件（高阶）",
+			"collection_group": "织物服饰类",
+			"quality": "蓝",
+			"price": 1200,
+			"value": 1200,
+			"sell_value": 1200,
+			"size": [
+				1,
+				2
+			],
+			"description": "古代贵族陪葬织锦的完整残幅，质地细腻，色彩虽有褪色但依旧清晰，织有祥云、瑞兽简化纹饰，在贵人陪葬坑、主墓室棺椁内部掉落，可用于合成门派专属防护服饰材料。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "鎏金古铜钱",
+			"category": "收集品",
+			"subtype": "货币类收集品（高阶）",
+			"collection_group": "古币类",
+			"quality": "蓝",
+			"price": 500,
+			"value": 500,
+			"sell_value": 500,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代皇室专用鎏金铜钱，表面鎏金完好，字迹清晰，铸造精美，可直接作为高阶货币使用，也可用于合成稀有道具，仅在主墓室、龙脉密室中掉落，掉落概率较低。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "完整玉料",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2000,
+			"value": 2000,
+			"sell_value": 2000,
+			"size": [
+				1,
+				1
+			],
+			"description": "完整的小块玉石原料，颜色温润，无破损，质地细腻，可直接用于雕琢高阶玉饰，也可作为合成极品玉饰的基础材料，在玉器陪葬区、龙脉宝珠周边暗格中掉落。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "白瓷描金烟壶",
+			"category": "收集品",
+			"subtype": "器物（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 2500,
+			"value": 2500,
+			"sell_value": 2500,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代高官专用白瓷描金烟壶，器型小巧精美，壶身描金纹饰完好，无磕碰破损，工艺精湛，在侧室贵人棺椁旁、器物箱中掉落，变现价值极高，也可作为门派声望道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "竹简残卷",
+			"category": "收集品",
+			"subtype": "文书件（高阶）",
+			"collection_group": "文书典籍类",
+			"quality": "蓝",
+			"price": 1800,
+			"value": 1800,
+			"sell_value": 1800,
+			"size": [
+				1,
+				1
+			],
+			"description": "多支完整竹简组成的残卷，字迹清晰，记录古代祭祀礼仪、风水布局相关内容，无腐朽破损，在主墓室文书台、龙脉密室中掉落，可解锁古墓隐藏地图线索，也可变现。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "青铜纹饰环扣",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1600,
+			"value": 1600,
+			"sell_value": 1600,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代贵族服饰、器物上的青铜环扣，造型精美，表面刻有复杂云雷纹饰，锈蚀极轻，工艺精湛，在主墓室陪葬品、贵人服饰残件中掉落，可用于合成高阶饰品，提升少量角色属性。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "白瓷描金油灯",
+			"category": "收集品",
+			"subtype": "器物（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 2800,
+			"value": 2800,
+			"sell_value": 2800,
+			"size": [
+				2,
+				1
+			],
+			"description": "古墓中用于高阶祭祀的白瓷描金油灯，器型端庄，灯身描金纹饰完整，釉色洁白，保存完好，在主墓室祭祀台、龙脉密室中掉落，可临时照明（微弱提升周边视野，无战斗加成），变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜小鼎",
+			"category": "收集品",
+			"subtype": "古金属器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1700,
+			"value": 1700,
+			"sell_value": 1700,
+			"size": [
+				2,
+				2
+			],
+			"description": "小型青铜礼鼎，器型规整，鼎身刻有简单饕餮纹饰，无破损，为古代祭祀专用小型礼器，在祭祀台、主墓室角落暗格中掉落，可用于合成高阶祭祀道具，解锁门派专属技能线索。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "玉佩挂件",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 1900,
+			"value": 1900,
+			"sell_value": 1900,
+			"size": [
+				1,
+				1
+			],
+			"description": "完整的简易玉佩挂件，质地温润，表面刻有简单平安纹，无破损，可直接佩戴（微弱提升角色防御），也可变现，在玉器陪葬区、暗格中掉落，掉落概率中等。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陶制镇墓兽摆件",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1400,
+			"value": 1400,
+			"sell_value": 1400,
+			"size": [
+				1,
+				1
+			],
+			"description": "小型陶制镇墓兽摆件，造型古朴，线条流畅，为古墓用于镇宅驱邪的陪葬品，无破损，在墓道尽头、侧室墙角暗格中掉落，可用于合成驱邪道具，也可变现。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜剑穗扣",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1300,
+			"value": 1300,
+			"sell_value": 1300,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代青铜剑的剑穗扣，造型精美，表面刻有剑纹，无锈蚀，质地坚硬，在主墓室兵器架、武士陪葬坑中掉落，可用于合成高阶兵器配件，提升少量兵器耐久。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "彩绘陶俑残件",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1600,
+			"value": 1600,
+			"sell_value": 1600,
+			"size": [
+				1,
+				1
+			],
+			"description": "彩绘陶俑的完整躯干或头部残件，色彩虽有褪色但依旧可辨，造型生动，为古代贵族陪葬陶俑，在石俑甬道、主墓室周边掉落，可用于解锁古墓背景故事，变现价值较高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "古玉扳指",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2200,
+			"value": 2200,
+			"sell_value": 2200,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代贵族佩戴的玉扳指，质地细腻，颜色温润，无破损，表面刻有简单纹路，可直接佩戴（微弱提升角色命中），也可变现，仅在主墓室、龙脉密室中掉落，掉落概率较低。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青花缠枝莲瓷瓶",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1800,
+			"value": 1800,
+			"sell_value": 1800,
+			"size": [
+				1,
+				2
+			],
+			"description": "青花工艺瓷瓶，瓶身绘有缠枝莲纹饰，釉色清亮，保存完整，器型偏高，需占用2格背包空间，为古代贵族核心陪葬品，在主墓室器物架、暗格中掉落，可用于合成高阶祭祀摆件，变现价值稳定。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜戈残件",
+			"category": "收集品",
+			"subtype": "古金属器（高阶）",
+			"collection_group": "金属礼器类",
+			"quality": "蓝",
+			"price": 2000,
+			"value": 2000,
+			"sell_value": 2000,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜戈的完整残件，保留戈头与部分戈柄，表面刻有兽纹，锈蚀极轻，质地坚硬，需占用横向2格背包，在武士陪葬坑、兵器库中掉落，可用于合成高阶兵器，提升少量攻击属性。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "云锦残幅",
+			"category": "收集品",
+			"subtype": "织物件（高阶）",
+			"collection_group": "织物服饰类",
+			"quality": "蓝",
+			"price": 2200,
+			"value": 2200,
+			"sell_value": 2200,
+			"size": [
+				2,
+				2
+			],
+			"description": "古代皇室专用云锦残幅，色彩艳丽，织有龙凤简化纹饰，质地精良，需占用2×2方格背包，在主墓室棺椁旁、皇室陪葬区掉落，可用于合成门派专属服饰，提升角色防御属性。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "玉璧挂件",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2500,
+			"value": 2500,
+			"sell_value": 2500,
+			"size": [
+				1,
+				2
+			],
+			"description": "圆形玉璧挂件，质地温润，表面刻有云雷纹，边缘规整无破损，需占用纵向2格背包，在玉器陪葬区、龙脉密室暗格中掉落，可直接佩戴，微弱提升角色气血。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青铜香炉",
+			"category": "收集品",
+			"subtype": "古金属器（高阶）",
+			"collection_group": "金属礼器类",
+			"quality": "蓝",
+			"price": 2800,
+			"value": 2800,
+			"sell_value": 2800,
+			"size": [
+				2,
+				2
+			],
+			"description": "小型青铜香炉，器型端庄，炉身刻有饕餮纹饰，无破损，为古代祭祀核心器物，需占用2×2方格背包，在主墓室祭祀台、龙脉密室中掉落，可用于合成高阶祭祀道具，解锁隐藏祭祀玩法。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "彩绘陶俑半身像",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1600,
+			"value": 1600,
+			"sell_value": 1600,
+			"size": [
+				2,
+				1
+			],
+			"description": "彩绘陶俑的完整半身像，色彩依稀可辨，造型生动，还原古代侍从样貌，需占用横向2格背包，在石俑甬道、侧室陪葬区掉落，可解锁古墓侍从相关背景故事。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "古玉手镯",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2300,
+			"value": 2300,
+			"sell_value": 2300,
+			"size": [
+				1,
+				2
+			],
+			"description": "完整古玉手镯，质地细腻，颜色莹润，表面刻有缠枝纹，无裂纹，需占用纵向2格背包，在贵人陪葬坑、玉器暗格中掉落，可直接佩戴，微弱提升角色闪避率。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "青铜车马饰件",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 1900,
+			"value": 1900,
+			"sell_value": 1900,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜车马的装饰部件，造型精美，表面刻有车马纹，锈蚀较轻，需占用横向2格背包，在车马陪葬坑、主墓室角落掉落，可用于合成高阶饰品，提升少量角色命中。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "竹简长卷",
+			"category": "收集品",
+			"subtype": "文书件（高阶）",
+			"collection_group": "文书典籍类",
+			"quality": "蓝",
+			"price": 2100,
+			"value": 2100,
+			"sell_value": 2100,
+			"size": [
+				2,
+				2
+			],
+			"description": "多支竹简串联而成的长卷，字迹清晰，记录古墓风水布局、陵主生平相关内容，无腐朽破损，需占用2×2方格背包，仅在龙脉密室、主墓室文书台掉落，可解锁完整古墓背景，合成高阶解谜道具。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "白瓷梅瓶",
+			"category": "收集品",
+			"subtype": "器物（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 3000,
+			"value": 3000,
+			"sell_value": 3000,
+			"size": [
+				1,
+				2
+			],
+			"description": "白瓷梅瓶，瓶身绘有梅花纹饰，釉色洁白，器型修长，保存完整，需占用纵向2格背包，在侧室贵人陪葬区、器物箱中掉落，变现价值极高，可作为门派声望高阶道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "青铜剑鞘残件",
+			"category": "收集品",
+			"subtype": "古金属件（高阶）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "蓝",
+			"price": 2400,
+			"value": 2400,
+			"sell_value": 2400,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜剑的剑鞘残件，表面刻有剑纹，锈蚀极轻，质地坚硬，保留完整鞘身轮廓，需占用横向2格背包，在主墓室兵器架、武士陪葬坑深处掉落，可用于合成高阶剑鞘，提升兵器耐久。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "和田玉碎块",
+			"category": "收集品",
+			"subtype": "玉石件（高阶）",
+			"collection_group": "玉器珍宝类",
+			"quality": "蓝",
+			"price": 2600,
+			"value": 2600,
+			"sell_value": 2600,
+			"size": [
+				2,
+				2
+			],
+			"description": "和田玉破碎后的较大块料，质地细腻温润，颜色纯正，带有复杂雕琢痕迹，需占用2×2方格背包，仅在龙脉密室、玉器核心陪葬区掉落，是合成极品玉饰的关键材料。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陶制编钟残件",
+			"category": "收集品",
+			"subtype": "古陶器（高阶）",
+			"collection_group": "墓室器物类",
+			"quality": "蓝",
+			"price": 1700,
+			"value": 1700,
+			"sell_value": 1700,
+			"size": [
+				1,
+				2
+			],
+			"description": "陶制编钟的完整残件，造型规整，表面刻有纹饰，敲击可发出清脆声响，需占用纵向2格背包，在祭祀台、主墓室角落掉落，可用于合成高阶祭祀乐器，辅助解锁隐藏密室。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "鎏金棺饰",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 18000,
+			"value": 18000,
+			"sell_value": 18000,
+			"size": [
+				1,
+				1
+			],
+			"description": "陵主棺椁专用鎏金饰件，表面刻有龙纹，鎏金完好无脱落，工艺精湛，在主墓室棺椁顶部暗格中掉落，可用于合成高阶棺饰道具，也可直接变现，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "皇室青铜棺环",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 17500,
+			"value": 17500,
+			"sell_value": 17500,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室陵寝棺椁专用青铜环，表面鎏金镶玉，刻有祥云纹饰，无锈蚀，质地坚硬，在主墓室棺椁两侧掉落，可用于合成皇室专属道具，提升少量角色防御属性。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "和田玉玉佩",
+			"category": "收集品",
+			"subtype": "玉石件（极品）",
+			"collection_group": "玉器珍宝类",
+			"quality": "紫",
+			"price": 19000,
+			"value": 19000,
+			"sell_value": 19000,
+			"size": [
+				1,
+				1
+			],
+			"description": "完整和田玉玉佩，质地温润莹白，表面刻有龙凤纹饰，无裂纹，在玉器陪葬区核心暗格中掉落，可直接佩戴，提升角色气血与防御，变现价值极高。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "风水秘卷",
+			"category": "收集品",
+			"subtype": "文书件（极品）",
+			"collection_group": "文书典籍类",
+			"quality": "紫",
+			"price": 18500,
+			"value": 18500,
+			"sell_value": 18500,
+			"size": [
+				1,
+				1
+			],
+			"description": "记录古墓风水布局与机关破解方法的秘卷，字迹清晰，保存完整，在龙脉密室文书台掉落，可解锁隐藏地图，辅助破解古墓核心机关，也可变现。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "鎏金白瓷灯",
+			"category": "收集品",
+			"subtype": "器物（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 17000,
+			"value": 17000,
+			"sell_value": 17000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室祭祀专用鎏金白瓷灯，灯身描金绘龙纹，釉色洁白，保存完好，在主墓室祭祀台掉落，可长期照明，提升周边视野范围，变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "皇室云锦残幅",
+			"category": "收集品",
+			"subtype": "织物件（极品）",
+			"collection_group": "织物服饰类",
+			"quality": "紫",
+			"price": 19500,
+			"value": 19500,
+			"sell_value": 19500,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室专属云锦残幅，色彩艳丽，织有龙凤呈祥纹饰，质地精良，在皇室陪葬坑中掉落，可用于合成门派专属高阶服饰，提升角色多项属性。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "金饼",
+			"category": "收集品",
+			"subtype": "货币类收集品（极品）",
+			"collection_group": "古币类",
+			"quality": "紫",
+			"price": 16000,
+			"value": 16000,
+			"sell_value": 16000,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代皇室流通金饼，纯度极高，造型规整，刻有皇室印记，仅在龙脉密室、主墓室暗格中掉落，可直接作为高阶货币使用，也可合成极品道具。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "青铜鎏金小鼎",
+			"category": "收集品",
+			"subtype": "古金属器（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 18800,
+			"value": 18800,
+			"sell_value": 18800,
+			"size": [
+				1,
+				1
+			],
+			"description": "小型青铜鎏金礼鼎，鼎身刻有饕餮纹，鎏金均匀，无破损，在祭祀台核心位置掉落，可用于合成高阶祭祀道具，解锁门派专属祭祀玩法。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "龙纹青铜剑穗",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 17200,
+			"value": 17200,
+			"sell_value": 17200,
+			"size": [
+				2,
+				1
+			],
+			"description": "皇室佩剑专用龙纹剑穗，青铜打造，表面鎏金，刻有龙纹，需占用横向2格背包，在武士陪葬坑深处掉落，可用于合成高阶剑穗，提升角色命中与攻击。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "青铜鎏金剑",
+			"category": "收集品",
+			"subtype": "古金属器（极品）",
+			"collection_group": "金属礼器类",
+			"quality": "紫",
+			"price": 20000,
+			"value": 20000,
+			"sell_value": 20000,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代青铜鎏金剑残件，保留完整剑刃，表面鎏金完好，刻有龙纹，质地坚硬，需占用横向2格背包，在兵器库核心区域掉落，可用于合成高阶兵器，提升大量攻击属性。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "彩绘陶俑全身像",
+			"category": "收集品",
+			"subtype": "古陶器（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 16800,
+			"value": 16800,
+			"sell_value": 16800,
+			"size": [
+				2,
+				1
+			],
+			"description": "完整彩绘陶俑全身像，色彩鲜艳，造型生动，还原皇室侍从样貌，需占用横向2格背包，在石俑甬道核心暗格中掉落，可解锁完整古墓侍从背景，变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "鎏金玉璧",
+			"category": "收集品",
+			"subtype": "玉石件（极品）",
+			"collection_group": "玉器珍宝类",
+			"quality": "紫",
+			"price": 19200,
+			"value": 19200,
+			"sell_value": 19200,
+			"size": [
+				1,
+				2
+			],
+			"description": "圆形鎏金玉璧，和田玉质地，表面鎏金镶宝石，刻有云雷纹，需占用纵向2格背包，在玉器陪葬区核心位置掉落，可直接佩戴，提升角色气血与闪避，也可变现。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陵主手记",
+			"category": "收集品",
+			"subtype": "文书件（极品）",
+			"collection_group": "文书典籍类",
+			"quality": "紫",
+			"price": 18200,
+			"value": 18200,
+			"sell_value": 18200,
+			"size": [
+				1,
+				2
+			],
+			"description": "陵主生前手记，记录陵寝布局与陪葬品位置，字迹清晰，保存完整，需占用纵向2格背包，在主墓室棺椁内部掉落，可解锁隐藏物资点，辅助快速摸金。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "皇室织锦挂毯",
+			"category": "收集品",
+			"subtype": "织物件（极品）",
+			"collection_group": "织物服饰类",
+			"quality": "紫",
+			"price": 19800,
+			"value": 19800,
+			"sell_value": 19800,
+			"size": [
+				1,
+				2
+			],
+			"description": "皇室专用织锦挂毯，完整残幅，织有龙凤纹饰，色彩艳丽，质地精良，需占用纵向2格背包，在皇室陪葬区暗格中掉落，可用于合成高阶防护服饰，提升角色防御与气血。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "鎏金青铜鼎",
+			"category": "收集品",
+			"subtype": "古金属器（极品）",
+			"collection_group": "金属礼器类",
+			"quality": "紫",
+			"price": 21000,
+			"value": 21000,
+			"sell_value": 21000,
+			"size": [
+				2,
+				2
+			],
+			"description": "中型鎏金青铜鼎，鼎身刻有饕餮纹与龙纹，鎏金完好，无破损，需占用2×2方格背包，在祭祀台核心暗格中掉落，可用于合成极品祭祀道具，解锁古墓核心机关。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "官窑青花瓶",
+			"category": "收集品",
+			"subtype": "古陶器（极品）",
+			"collection_group": "墓室器物类",
+			"quality": "紫",
+			"price": 20500,
+			"value": 20500,
+			"sell_value": 20500,
+			"size": [
+				2,
+				2
+			],
+			"description": "皇室官窑青花瓶，瓶身绘有缠枝莲龙纹，釉色清亮，保存完整，需占用2×2方格背包，在主墓室器物架核心位置掉落，变现价值极高，可作为门派声望顶级道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "龙凤玉扳指",
+			"category": "收集品",
+			"subtype": "玉石件（极品）",
+			"collection_group": "玉器珍宝类",
+			"quality": "紫",
+			"price": 22000,
+			"value": 22000,
+			"sell_value": 22000,
+			"size": [
+				2,
+				3
+			],
+			"description": "皇室专属龙凤玉扳指，和田羊脂玉质地，表面刻有龙凤呈祥纹饰，镶嵌宝石，需占用2×3方格背包，仅在龙脉密室核心暗格中掉落，可直接佩戴，大幅提升角色命中与攻击，稀有度极高。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "鎏金车马饰套装",
+			"category": "收集品",
+			"subtype": "古金属件（极品）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "紫",
+			"price": 21500,
+			"value": 21500,
+			"sell_value": 21500,
+			"size": [
+				3,
+				2
+			],
+			"description": "皇室车马专用鎏金饰件套装，包含车马辕饰、车轴饰共3件，表面刻有龙纹，鎏金完好，需占用3×2方格背包，在车马陪葬坑核心区域掉落，可用于合成极品车马道具，提升小队移动速度，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "纯金棺饰",
+			"category": "收集品",
+			"subtype": "古金属件（至尊）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "金",
+			"price": 180000,
+			"value": 180000,
+			"sell_value": 180000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室陵主棺椁专属纯金饰件，表面镂空雕刻龙凤纹，纯金打造无杂质，工艺极致精湛，仅在主墓室棺椁核心暗格中掉落，可用于合成至尊棺饰道具，变现价值堪称顶级，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "羊脂玉龙凤玉佩",
+			"category": "收集品",
+			"subtype": "玉石件（至尊）",
+			"collection_group": "玉器珍宝类",
+			"quality": "金",
+			"price": 190000,
+			"value": 190000,
+			"sell_value": 190000,
+			"size": [
+				1,
+				1
+			],
+			"description": "顶级羊脂玉打造的龙凤玉佩，质地莹白如脂，表面浮雕龙凤呈祥纹饰，镶嵌细小红宝石，无任何裂纹，在玉器陪葬区至尊暗格中掉落，可直接佩戴，大幅提升角色气血、防御与闪避，稀有度拉满。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "皇室风水秘卷",
+			"category": "收集品",
+			"subtype": "文书件（至尊）",
+			"collection_group": "文书典籍类",
+			"quality": "金",
+			"price": 185000,
+			"value": 185000,
+			"sell_value": 185000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室专属风水秘卷，记录天下古墓风水布局与核心机关破解之法，字迹工整，鎏金装帧，保存完好，仅在龙脉密室核心文书台掉落，可解锁所有隐藏地图，直接破解古墓终极机关，价值连城。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "纯金白瓷灯",
+			"category": "收集品",
+			"subtype": "器物（至尊）",
+			"collection_group": "墓室器物类",
+			"quality": "金",
+			"price": 170000,
+			"value": 170000,
+			"sell_value": 170000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室至尊祭祀专用纯金白瓷灯，灯身鎏金绘龙凤纹，釉色洁白如玉，纯金灯座镶嵌宝石，在主墓室祭祀台核心位置掉落，可永久照明，大幅提升周边视野，同时附带微弱驱邪效果，变现价值极高。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "鎏金云锦挂毯",
+			"category": "收集品",
+			"subtype": "织物件（至尊）",
+			"collection_group": "织物服饰类",
+			"quality": "金",
+			"price": 195000,
+			"value": 195000,
+			"sell_value": 195000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室至尊鎏金云锦挂毯残幅，色彩绚丽，织有龙凤呈祥全景纹饰，表面鎏金点缀，质地极致精良，在皇室陪葬坑核心暗格中掉落，可用于合成门派至尊防护服饰，提升角色所有基础属性。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "纯金饼",
+			"category": "收集品",
+			"subtype": "货币类收集品（至尊）",
+			"collection_group": "古币类",
+			"quality": "金",
+			"price": 160000,
+			"value": 160000,
+			"sell_value": 160000,
+			"size": [
+				1,
+				1
+			],
+			"description": "古代皇室至尊纯金饼，纯度接近百分百，造型规整，刻有皇室专属图腾，仅在龙脉密室最深处、主墓室棺椁内部暗格中掉落，可直接作为顶级货币使用，也是合成终极道具的核心材料。",
+			"collection_groups": [
+				"古币类"
+			]
+		},
+		{
+			"name": "纯金鎏金小鼎",
+			"category": "收集品",
+			"subtype": "古金属器（至尊）",
+			"collection_group": "墓室器物类",
+			"quality": "金",
+			"price": 188000,
+			"value": 188000,
+			"sell_value": 188000,
+			"size": [
+				2,
+				1
+			],
+			"description": "小型纯金鎏金礼鼎，鼎身镂空雕刻饕餮纹与龙纹，纯金打造，鎏金均匀，无任何破损，需占用横向2格背包，在祭祀台至尊暗格中掉落，可用于合成至尊祭祀道具，解锁门派终极祭祀玩法。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "纯金鎏金剑",
+			"category": "收集品",
+			"subtype": "古金属器（至尊）",
+			"collection_group": "金属礼器类",
+			"quality": "金",
+			"price": 200000,
+			"value": 200000,
+			"sell_value": 200000,
+			"size": [
+				2,
+				1
+			],
+			"description": "古代至尊纯金鎏金剑残件，保留完整剑刃与剑柄，纯金打造，表面鎏金完好，刻有龙凤纹，质地坚硬无比，需占用横向2格背包，在兵器库最深处掉落，可用于合成终极兵器，大幅提升角色攻击与命中。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "纯金镶玉璧",
+			"category": "收集品",
+			"subtype": "玉石件（至尊）",
+			"collection_group": "玉器珍宝类",
+			"quality": "金",
+			"price": 192000,
+			"value": 192000,
+			"sell_value": 192000,
+			"size": [
+				1,
+				2
+			],
+			"description": "圆形纯金镶玉璧，顶级和田羊脂玉为底，边缘纯金镶嵌，表面刻有云雷纹与龙凤纹，镶嵌多颗宝石，需占用纵向2格背包，在玉器陪葬区核心至尊位置掉落，可直接佩戴，大幅提升角色气血、闪避与防御，变现价值顶级。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "陵主亲笔手记",
+			"category": "收集品",
+			"subtype": "文书件（至尊）",
+			"collection_group": "文书典籍类",
+			"quality": "金",
+			"price": 182000,
+			"value": 182000,
+			"sell_value": 182000,
+			"size": [
+				1,
+				2
+			],
+			"description": "陵主生前亲笔书写的手记，记录陵寝所有秘密、陪葬品终极位置与机关核心解法，字迹清晰，鎏金装帧，需占用纵向2格背包，在主墓室棺椁最内侧掉落，可解锁所有隐藏物资点与终极古墓背景，辅助快速通关。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "纯金青铜鼎",
+			"category": "收集品",
+			"subtype": "古金属器（至尊）",
+			"collection_group": "金属礼器类",
+			"quality": "金",
+			"price": 210000,
+			"value": 210000,
+			"sell_value": 210000,
+			"size": [
+				2,
+				2
+			],
+			"description": "中型纯金青铜鼎，鼎身浮雕饕餮纹与龙凤纹，纯金打造，无任何破损，工艺极致精湛，需占用2×2方格背包，在祭祀台最核心暗格中掉落，可用于合成终极祭祀道具，解锁古墓终极机关，稀有度极高。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "御窑青花瓶",
+			"category": "收集品",
+			"subtype": "古陶器（至尊）",
+			"collection_group": "墓室器物类",
+			"quality": "金",
+			"price": 205000,
+			"value": 205000,
+			"sell_value": 205000,
+			"size": [
+				2,
+				2
+			],
+			"description": "皇室御窑专属青花瓶，瓶身绘有龙凤缠枝莲全景纹饰，釉色清亮莹润，保存完整无瑕疵，需占用2×2方格背包，在主墓室器物架最核心位置掉落，变现价值堪称顶级，可作为门派声望终极道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "赤金镶宝石玉扳指",
+			"category": "收集品",
+			"subtype": "玉石件（至尊）",
+			"collection_group": "玉器珍宝类",
+			"quality": "金",
+			"price": 220000,
+			"value": 220000,
+			"sell_value": 220000,
+			"size": [
+				2,
+				3
+			],
+			"description": "皇室至尊赤金镶宝石玉扳指，顶级和田羊脂玉为底，外层赤金包裹，镶嵌一颗大颗红宝石与多颗蓝宝石，表面刻有龙凤呈祥纹饰，需占用2×3方格背包，仅在龙脉密室终极暗格中掉落，可直接佩戴，极致提升角色命中、攻击与暴击，为金色稀有物品。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "纯金车马饰套装",
+			"category": "收集品",
+			"subtype": "古金属件（至尊）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "金",
+			"price": 215000,
+			"value": 215000,
+			"sell_value": 215000,
+			"size": [
+				3,
+				2
+			],
+			"description": "皇室至尊纯金车马饰套装，包含车马辕饰、车轴饰、车盖饰共5件，纯金打造，表面雕刻龙凤纹，鎏金点缀，需占用3×2方格背包，在车马陪葬坑最核心区域掉落，可用于合成终极车马道具，大幅提升小队移动速度与防御，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "赤金棺椁至尊饰",
+			"category": "收集品",
+			"subtype": "古金属件（终极）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "皇室陵主棺椁终极专属赤金饰件，赤金打造，镶嵌顶级红宝石与和田玉，表面镂空雕刻龙凤呈祥全景纹饰，工艺登峰造极，仅在主墓室棺椁终极暗格中掉落，可合成终极棺饰道具，变现价值至高无上，掉落概率极低。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "龙脉镇邪佩",
+			"category": "收集品",
+			"subtype": "玉石件（终极）",
+			"collection_group": "玉器珍宝类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "龙脉核心孕育的镇邪玉佩，顶级和田羊脂玉打造，镶嵌赤金与红宝石，散发浓郁龙脉气息，表面刻有上古镇邪纹饰，仅在龙脉密室终极区域掉落，佩戴可大幅提升角色所有基础属性，附带驱邪效果，稀有度拉满。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "上古风水秘卷",
+			"category": "收集品",
+			"subtype": "文书件（终极）",
+			"collection_group": "文书典籍类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "上古传承的风水秘卷，记录天下龙脉古墓布局与终极机关破解之法，竹简鎏金镶玉，字迹清晰无残缺，仅在龙脉密室核心文书台终极位置掉落，可解锁所有地图终极隐藏区域，直接破解古墓所有机关。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		},
+		{
+			"name": "赤金鎏金祭祀灯",
+			"category": "收集品",
+			"subtype": "器物（终极）",
+			"collection_group": "墓室器物类",
+			"quality": "红",
+			"price": 800000,
+			"value": 800000,
+			"sell_value": 800000,
+			"size": [
+				1,
+				1
+			],
+			"description": "终极祭祀专用赤金鎏金灯，灯身赤金打造，鎏金均匀，镶嵌多颗宝石，灯芯为上古灵草纤维，可永久照明，大幅提升周边视野，附带强力驱邪效果，可驱散古墓所有邪祟，仅在祭祀台终极暗格中掉落。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "皇室鎏金织锦龙旗",
+			"category": "收集品",
+			"subtype": "织物件（终极）",
+			"collection_group": "织物服饰类",
+			"quality": "红",
+			"price": 1400000,
+			"value": 1400000,
+			"sell_value": 1400000,
+			"size": [
+				1,
+				2
+			],
+			"description": "皇室专属鎏金织锦龙旗，完整无破损，旗面织有五爪金龙纹饰，边缘赤金镶边，质地精良，色彩艳丽，需占用纵向2格背包（单格均价700000铜钱），仅在皇室陪葬坑终极暗格中掉落，佩戴可大幅提升角色所有属性，附带小队增益效果。",
+			"collection_groups": [
+				"织物服饰类"
+			]
+		},
+		{
+			"name": "上古青铜赤金剑",
+			"category": "收集品",
+			"subtype": "古金属器（终极）",
+			"collection_group": "金属礼器类",
+			"quality": "红",
+			"price": 1400000,
+			"value": 1400000,
+			"sell_value": 1400000,
+			"size": [
+				2,
+				1
+			],
+			"description": "上古传承青铜赤金剑，青铜为身、赤金为刃，表面刻有上古龙纹，质地坚硬无比，保留完整剑身，需占用横向2格背包（单格均价700000铜钱），仅在兵器库终极深处掉落，可合成终极兵器，极致提升角色攻击、命中与暴击。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "至尊纯金青铜鼎",
+			"category": "收集品",
+			"subtype": "古金属器（终极）",
+			"collection_group": "金属礼器类",
+			"quality": "红",
+			"price": 2400000,
+			"value": 2400000,
+			"sell_value": 2400000,
+			"size": [
+				2,
+				2
+			],
+			"description": "终极祭祀专用至尊纯金青铜鼎，纯金打造，鼎身浮雕上古饕餮纹与龙凤纹，镶嵌多颗宝石，无任何破损，需占用2×2方格背包（单格均价600000铜钱），仅在祭祀台终极核心暗格中掉落，可合成终极祭祀道具，解锁古墓终极玩法。",
+			"collection_groups": [
+				"金属礼器类"
+			]
+		},
+		{
+			"name": "御窑孤品青花龙瓶",
+			"category": "收集品",
+			"subtype": "古陶器（终极）",
+			"collection_group": "墓室器物类",
+			"quality": "红",
+			"price": 2400000,
+			"value": 2400000,
+			"sell_value": 2400000,
+			"size": [
+				2,
+				2
+			],
+			"description": "皇室御窑孤品青花龙瓶，瓶身绘有五爪金龙与缠枝莲纹饰，釉色莹润如玉，保存完整无瑕疵，需占用2×2方格背包（单格均价600000铜钱），仅在主墓室器物架终极位置掉落，变现价值堪称终极，可作为门派声望至尊道具。",
+			"collection_groups": [
+				"墓室器物类"
+			]
+		},
+		{
+			"name": "龙脉至尊玉璧",
+			"category": "收集品",
+			"subtype": "玉石件（终极）",
+			"collection_group": "玉器珍宝类",
+			"quality": "红",
+			"price": 4800000,
+			"value": 4800000,
+			"sell_value": 4800000,
+			"size": [
+				2,
+				3
+			],
+			"description": "龙脉核心专属至尊玉璧，顶级羊脂玉为底，赤金镶边，镶嵌多颗珍稀宝石，表面刻有上古龙脉图腾，散发极强龙脉气息，需占用2×3方格背包（单格均价800000铜钱），仅在龙脉密室最深处掉落，佩戴可大幅提升角色所有属性，附带群体防护效果。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "纯金车马仪仗套装",
+			"category": "收集品",
+			"subtype": "古金属件（终极）",
+			"collection_group": "棺椁陪葬类",
+			"quality": "红",
+			"price": 480000,
+			"value": 480000,
+			"sell_value": 480000,
+			"size": [
+				3,
+				2
+			],
+			"description": "皇室终极纯金车马仪仗套装，包含车马辕饰、车轴饰、车盖饰等6件，纯金打造，表面雕刻龙凤纹，需占用3×2方格背包（单格均价80000铜钱），仅在车马陪葬坑终极核心区域掉落，可合成终极车马道具，大幅提升小队移动速度与群体防御。",
+			"collection_groups": [
+				"棺椁陪葬类"
+			]
+		},
+		{
+			"name": "龙脉核心玉印",
+			"category": "收集品",
+			"subtype": "玉石件（终极）",
+			"collection_group": "玉器珍宝类",
+			"quality": "红",
+			"price": 7200000,
+			"value": 7200000,
+			"sell_value": 7200000,
+			"size": [
+				3,
+				3
+			],
+			"description": "上古陵主专属龙脉核心玉印，顶级羊脂玉打造，印面刻有陵主专属图腾与上古文字，赤金镶边，镶嵌一颗顶级红宝石，需占用3×3方格背包（单格均价800000铜钱），仅在主墓室棺椁终极内侧掉落，佩戴可解锁角色终极技能，提升所有属性至顶级，可解锁古墓终极区域。",
+			"collection_groups": [
+				"玉器珍宝类"
+			]
+		},
+		{
+			"name": "上古陵主手记（全卷）",
+			"category": "收集品",
+			"subtype": "文书件（终极）",
+			"collection_group": "文书典籍类",
+			"quality": "红",
+			"price": 7200000,
+			"value": 7200000,
+			"sell_value": 7200000,
+			"size": [
+				3,
+				3
+			],
+			"description": "上古陵主亲笔书写的完整手记，记录所有古墓秘密、龙脉分布与终极宝藏位置，竹简鎏金镶玉，装帧极致精美，需占用3×3方格背包（单格均价800000铜钱），仅在主墓室棺椁终极内侧掉落，可解锁游戏终极剧情与隐藏结局。",
+			"collection_groups": [
+				"文书典籍类"
+			]
+		}
+	]
+}

@@ -1,0 +1,10 @@
+# Godot-generated cache and imported translation files.
+.godot/
+*.translation
+
+# Local previews and temporary files.
+/tmp/
+
+# Python helper cache.
+__pycache__/
+*.py[cod]

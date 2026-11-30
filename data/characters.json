@@ -1,0 +1,49 @@
+[
+	{
+		"id": "role_1",
+		"name": "摸金校尉",
+		"color": "#B2E870",
+		"active": "主动技能：待填写。",
+		"passive": "被动技能：待填写。",
+		"active_skill": {
+			"name": "主动技能待配置",
+			"description": "后续按文档填写具体效果。",
+			"uses_per_battle": 1,
+			"cooldown": 0,
+			"effects": []
+		},
+		"passive_skill": {
+			"name": "被动技能待配置",
+			"description": "后续按文档填写具体效果。",
+			"timing": "battle_start",
+			"effects": []
+		}
+	},
+	{
+		"id": "role_2",
+		"name": "发丘天官",
+		"color": "#70C8FF",
+		"active": "主动技能：待填写。",
+		"passive": "被动技能：待填写。",
+		"active_skill": {"name": "主动技能待配置", "description": "后续按文档填写具体效果。", "uses_per_battle": 1, "cooldown": 0, "effects": []},
+		"passive_skill": {"name": "被动技能待配置", "description": "后续按文档填写具体效果。", "timing": "battle_start", "effects": []}
+	},
+	{
+		"id": "role_3",
+		"name": "搬山道人",
+		"color": "#FFCB74",
+		"active": "主动技能：待填写。",
+		"passive": "被动技能：待填写。",
+		"active_skill": {"name": "主动技能待配置", "description": "后续按文档填写具体效果。", "uses_per_battle": 1, "cooldown": 0, "effects": []},
+		"passive_skill": {"name": "被动技能待配置", "description": "后续按文档填写具体效果。", "timing": "battle_start", "effects": []}
+	},
+	{
+		"id": "role_4",
+		"name": "卸岭力士",
+		"color": "#C8A7FF",
+		"active": "主动技能：待填写。",
+		"passive": "被动技能：待填写。",
+		"active_skill": {"name": "主动技能待配置", "description": "后续按文档填写具体效果。", "uses_per_battle": 1, "cooldown": 0, "effects": []},
+		"passive_skill": {"name": "被动技能待配置", "description": "后续按文档填写具体效果。", "timing": "battle_start", "effects": []}
+	}
+]

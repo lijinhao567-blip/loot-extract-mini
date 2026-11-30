@@ -1,0 +1,39 @@
+{
+	"低爆率物资点": {
+		"tier": "low",
+		"display_name": "低爆率物资点",
+		"description": "数量较多，主要产出基础陪葬物，较难摸到高价值物资。",
+		"search_count_min": 1,
+		"search_count_max": 3,
+		"search_roll_bonus": -10,
+		"containers": ["陶瓮", "布囊", "石龛", "铜罐", "木匣", "铁箱"]
+	},
+	"中爆率物资点": {
+		"tier": "medium",
+		"display_name": "中爆率物资点",
+		"description": "数量中等，有一定概率产出高价值物资。",
+		"search_count_min": 2,
+		"search_count_max": 4,
+		"search_roll_bonus": 10,
+		"containers": ["玉龛", "青铜鼎", "秘囊"]
+	},
+	"高爆率物资点": {
+		"tier": "high",
+		"display_name": "高爆率物资点",
+		"description": "数量较少，更容易产出高价值物资。",
+		"search_count_min": 3,
+		"search_count_max": 5,
+		"search_roll_bonus": 30,
+		"containers": ["金龛", "龙纹罐"]
+	},
+	"终极爆率物资点": {
+		"tier": "ultimate",
+		"display_name": "终极爆率物资点",
+		"description": "数量极少，必定保底产出高价值物资。",
+		"search_count_min": 4,
+		"search_count_max": 6,
+		"search_roll_bonus": 55,
+		"guaranteed_quality": "紫",
+		"containers": ["陵主棺龛"]
+	}
+}

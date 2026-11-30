@@ -1,0 +1,222 @@
+[gd_scene load_steps=4 format=3 uid="uid://dgvqj1g71u8ca"]
+
+[ext_resource type="Script" path="res://scripts/run_prep.gd" id="1_runprep"]
+[ext_resource type="Script" path="res://scripts/warehouse_grid.gd" id="2_grid"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/run_prep_hero.png" id="3_runprepbg"]
+
+[node name="RunPrep" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_runprep")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+z_index = -20
+mouse_filter = 2
+color = Color(0.0470588, 0.0784314, 0.0901961, 1)
+
+[node name="BackgroundTexture" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+z_index = -10
+mouse_filter = 2
+texture = ExtResource("3_runprepbg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="RootMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = 24.0
+offset_right = -28.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RootVBox" type="VBoxContainer" parent="RootMargin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="HeaderRow" type="HBoxContainer" parent="RootMargin/RootVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 64)
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="RootMargin/RootVBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 30
+text = "入局准备"
+
+[node name="BackButton" type="Button" parent="RootMargin/RootVBox/HeaderRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(140, 0)
+text = "返回"
+
+[node name="BodyRow" type="HBoxContainer" parent="RootMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="LeftPanel" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LeftMargin" type="MarginContainer" parent="RootMargin/RootVBox/BodyRow/LeftPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 20
+
+[node name="LeftVBox" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MapLabel" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "地图：--"
+
+[node name="ModeLabel" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "模式：--"
+
+[node name="StatsTitle" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "入局属性"
+
+[node name="StatsLabel" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "血量：0    护甲：0\n速度：0    攻击：0"
+
+[node name="EquipmentTitle" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "已装备"
+
+[node name="EquipmentList" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SpecialSkillTitle" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "特殊技能"
+
+[node name="SpecialSkillSelect" type="OptionButton" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="SpecialSkillInfo" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftPanel/LeftMargin/LeftVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "未选择特殊技能"
+
+[node name="RightPanel" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RightMargin" type="MarginContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 20
+
+[node name="RightVBox" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="CarryTitle" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "携带物资"
+
+[node name="CarrySummary" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "入局背包：0/6    保险容量：0/2"
+
+[node name="CarryGrid" type="Control" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("2_grid")
+columns = 3
+rows = 2
+cell_size = 38
+
+[node name="SelectedCarryLabel" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "未选中携带物品"
+
+[node name="RemoveCarryButton" type="Button" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 42)
+text = "移回仓库"
+
+[node name="ClearCarryButton" type="Button" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 42)
+text = "清空入局背包"
+
+[node name="CarryScroll" type="ScrollContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="CarryList" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/CarryScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="FooterRow" type="HBoxContainer" parent="RootMargin/RootVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 56)
+theme_override_constants/separation = 14
+
+[node name="FooterHint" type="Label" parent="RootMargin/RootVBox/FooterRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "确认装备与携带物资后开始行动。"
+
+[node name="StartRunButton" type="Button" parent="RootMargin/RootVBox/FooterRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(180, 0)
+text = "开始行动"
+
+[node name="HintDialog" type="AcceptDialog" parent="."]
+unique_name_in_owner = true
+title = "提示"
+
+[connection signal="pressed" from="RootMargin/RootVBox/HeaderRow/BackButton" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/RemoveCarryButton" to="." method="_on_remove_carry_pressed"]
+[connection signal="pressed" from="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ClearCarryButton" to="." method="_on_clear_carry_pressed"]
+[connection signal="pressed" from="RootMargin/RootVBox/FooterRow/StartRunButton" to="." method="_on_start_run_pressed"]

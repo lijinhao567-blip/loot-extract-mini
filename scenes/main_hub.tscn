@@ -1,0 +1,1213 @@
+[gd_scene load_steps=5 format=3 uid="uid://d4u3jlwm57ja7"]
+
+[ext_resource type="Script" path="res://scripts/main_hub.gd" id="1_bvjmx"]
+[ext_resource type="Script" path="res://scripts/map_wheel.gd" id="2_km41h"]
+[ext_resource type="Script" path="res://scripts/warehouse_grid.gd" id="3_warehouse"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/main_hub_hero.png" id="4_mainhubbg"]
+
+[node name="MainHub" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bvjmx")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+z_index = -20
+color = Color(0.0470588, 0.0784314, 0.0901961, 0.10)
+
+[node name="BackgroundTexture" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+z_index = -10
+mouse_filter = 2
+texture = ExtResource("4_mainhubbg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="RootMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 18.0
+offset_right = -20.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="RootVBox" type="VBoxContainer" parent="RootMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TopBar" type="HBoxContainer" parent="RootMargin/RootVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+theme_override_constants/separation = 10
+
+[node name="PlayerCard" type="PanelContainer" parent="RootMargin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PlayerMargin" type="MarginContainer" parent="RootMargin/RootVBox/TopBar/PlayerCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 3
+
+[node name="PlayerVBox" type="VBoxContainer" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="PlayerBadge" type="Label" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox"]
+layout_mode = 2
+text = "玩家档案"
+
+[node name="PlayerInfoRow" type="HBoxContainer" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="AvatarFrame" type="PanelContainer" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox/PlayerInfoRow"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(42, 34)
+
+[node name="AvatarLabel" type="Label" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox/PlayerInfoRow/AvatarFrame"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "头像"
+
+[node name="NameLevelColumn" type="VBoxContainer" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox/PlayerInfoRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(175, 0)
+theme_override_constants/separation = 1
+
+[node name="PlayerName" type="Label" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox/PlayerInfoRow/NameLevelColumn"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "行动者 1"
+
+[node name="PlayerLevel" type="Label" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox/PlayerInfoRow/NameLevelColumn"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "等级：1"
+
+[node name="PlayerId" type="Label" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox/PlayerInfoRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ID：--"
+
+[node name="PlayerCoins" type="Label" parent="RootMargin/RootVBox/TopBar/PlayerCard/PlayerMargin/PlayerVBox/PlayerInfoRow"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(120, 0)
+horizontal_alignment = 2
+text = "金币：0"
+
+[node name="QuitGameButton" type="Button" parent="RootMargin/RootVBox/TopBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(146, 0)
+text = "退出游戏"
+
+[node name="BodyRow" type="HBoxContainer" parent="RootMargin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="LeftStage" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StageMargin" type="MarginContainer" parent="RootMargin/RootVBox/BodyRow/LeftStage"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="StageVBox" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="StickmanTitle" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "待命角色"
+
+[node name="CharacterCenter" type="CenterContainer" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="StickmanArea" type="Control" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter"]
+layout_mode = 2
+custom_minimum_size = Vector2(300, 205)
+
+[node name="CharacterPlate" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 98.0
+offset_top = 22.0
+offset_right = 202.0
+offset_bottom = 248.0
+
+[node name="CharacterGlow" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 236.0
+offset_right = 204.0
+offset_bottom = 258.0
+
+[node name="CharacterShadow" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 98.0
+offset_top = 240.0
+offset_right = 202.0
+offset_bottom = 254.0
+
+[node name="CharacterSprite" type="TextureRect" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = -20.0
+offset_top = -96.0
+offset_right = 320.0
+offset_bottom = 306.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Head" type="ColorRect" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 24.0
+offset_right = 184.0
+offset_bottom = 88.0
+color = Color(0.701961, 0.905882, 0.47451, 1)
+
+[node name="Body" type="ColorRect" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 147.0
+offset_top = 90.0
+offset_right = 157.0
+offset_bottom = 206.0
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="ArmLeft" type="ColorRect" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 120.0
+offset_right = 153.0
+offset_bottom = 130.0
+rotation = 0.45
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="ArmRight" type="ColorRect" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 151.0
+offset_top = 120.0
+offset_right = 209.0
+offset_bottom = 130.0
+rotation = -0.45
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="LegLeft" type="ColorRect" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 208.0
+offset_right = 136.0
+offset_bottom = 286.0
+rotation = 0.35
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="LegRight" type="ColorRect" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox/CharacterCenter/StickmanArea"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 208.0
+offset_right = 180.0
+offset_bottom = 286.0
+rotation = -0.35
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="StageNote" type="Label" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 0
+text = "当前角色：基础火柴人模型"
+
+[node name="SwitchCharacterButton" type="Button" parent="RootMargin/RootVBox/BodyRow/LeftStage/StageMargin/StageVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 38)
+text = "切换角色"
+
+[node name="RightPanel" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RightMargin" type="MarginContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="RightVBox" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="MapLabel" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+text = "地图轮盘"
+
+[node name="WheelFrame" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 280)
+
+[node name="MapWheel" type="Control" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/WheelFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(430, 280)
+script = ExtResource("2_km41h")
+
+[node name="SelectedMapCard" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 112)
+
+[node name="SelectedMapMargin" type="MarginContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/SelectedMapCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="SelectedMapVBox" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/SelectedMapCard/SelectedMapMargin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="SelectedMap" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/SelectedMapCard/SelectedMapMargin/SelectedMapVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 30)
+theme_override_font_sizes/font_size = 18
+text = "黄河地下陵寝"
+
+[node name="MapDescription" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/SelectedMapCard/SelectedMapMargin/SelectedMapVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 42)
+autowrap_mode = 3
+clip_text = true
+size_flags_vertical = 3
+text = "地图说明"
+
+[node name="ModeCard" type="PanelContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 102)
+
+[node name="ModeMargin" type="MarginContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 6
+
+[node name="ModeVBox" type="VBoxContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard/ModeMargin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ModeLabel" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard/ModeMargin/ModeVBox"]
+layout_mode = 2
+text = "选择模式"
+
+[node name="ModeButtons" type="HBoxContainer" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard/ModeMargin/ModeVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 34)
+theme_override_constants/separation = 12
+
+[node name="ModeNormalButton" type="Button" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard/ModeMargin/ModeVBox/ModeButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(78, 30)
+toggle_mode = true
+text = "凡陵"
+
+[node name="ModeSecretButton" type="Button" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard/ModeMargin/ModeVBox/ModeButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(78, 30)
+toggle_mode = true
+text = "秘陵"
+
+[node name="ModeTopSecretButton" type="Button" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard/ModeMargin/ModeVBox/ModeButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(78, 30)
+toggle_mode = true
+text = "天陵"
+
+[node name="ModeLockedLabel" type="Label" parent="RootMargin/RootVBox/BodyRow/RightPanel/RightMargin/RightVBox/ModeCard/ModeMargin/ModeVBox/ModeButtons"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+custom_minimum_size = Vector2(0, 30)
+size_flags_horizontal = 3
+vertical_alignment = 1
+clip_text = true
+text = "该地图暂未开放"
+
+[node name="BottomDock" type="PanelContainer" parent="RootMargin/RootVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+
+[node name="BottomMargin" type="MarginContainer" parent="RootMargin/RootVBox/BottomDock"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 4
+
+[node name="BottomNav" type="HBoxContainer" parent="RootMargin/RootVBox/BottomDock/BottomMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="WarehouseButton" type="Button" parent="RootMargin/RootVBox/BottomDock/BottomMargin/BottomNav"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 36)
+text = "仓库"
+
+[node name="ShopButton" type="Button" parent="RootMargin/RootVBox/BottomDock/BottomMargin/BottomNav"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 36)
+text = "商城"
+
+[node name="CollectionButton" type="Button" parent="RootMargin/RootVBox/BottomDock/BottomMargin/BottomNav"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 36)
+text = "收藏图鉴"
+
+[node name="SettingsButton" type="Button" parent="RootMargin/RootVBox/BottomDock/BottomMargin/BottomNav"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 36)
+text = "设置"
+
+[node name="HintDialog" type="AcceptDialog" parent="."]
+unique_name_in_owner = true
+title = "提示"
+
+[node name="PageLayer" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PageBackground" type="ColorRect" parent="PageLayer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0470588, 0.0784314, 0.0901961, 1)
+
+[node name="PageMargin" type="MarginContainer" parent="PageLayer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 16.0
+offset_right = -24.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PageVBox" type="VBoxContainer" parent="PageLayer/PageMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PageHeader" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 52)
+
+[node name="PageTitle" type="Label" parent="PageLayer/PageMargin/PageVBox/PageHeader"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 28
+text = "页面"
+
+[node name="BackToHubButton" type="Button" parent="PageLayer/PageMargin/PageVBox/PageHeader"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(140, 0)
+text = "返回"
+
+[node name="SettingsPage" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SettingsPageMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/SettingsPage"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="SettingsVBox" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/SettingsPage/SettingsPageMargin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="NameLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/SettingsPage/SettingsPageMargin/SettingsVBox"]
+layout_mode = 2
+text = "玩家名称"
+
+[node name="NameEdit" type="LineEdit" parent="PageLayer/PageMargin/PageVBox/SettingsPage/SettingsPageMargin/SettingsVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "输入玩家名称"
+max_length = 12
+
+[node name="AvatarChoiceLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/SettingsPage/SettingsPageMargin/SettingsVBox"]
+layout_mode = 2
+text = "头像颜色"
+
+[node name="AvatarOptions" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox/SettingsPage/SettingsPageMargin/SettingsVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SaveProfileButton" type="Button" parent="PageLayer/PageMargin/PageVBox/SettingsPage/SettingsPageMargin/SettingsVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 46)
+text = "保存"
+
+[node name="WarehousePage" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="EquipmentPanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage"]
+layout_mode = 2
+size_flags_horizontal = 2
+custom_minimum_size = Vector2(520, 0)
+
+[node name="EquipmentMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="EquipmentLayer" type="Control" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin"]
+layout_mode = 2
+
+[node name="EquipmentValue" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 260.0
+offset_bottom = 32.0
+theme_override_font_sizes/font_size = 20
+text = "装备价值：0"
+
+[node name="CombatStats" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 34.0
+offset_right = 300.0
+offset_bottom = 88.0
+text = "战斗属性\n血量：100    护甲：0\n速度：10    攻击：10"
+
+[node name="ArmorSlot" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 86.0
+offset_right = 142.0
+offset_bottom = 328.0
+
+[node name="ArmorLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/ArmorSlot"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 0
+clip_text = false
+theme_override_font_sizes/font_size = 24
+text = "盔甲"
+
+[node name="WarehouseStickman" type="Control" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 86.0
+offset_right = 306.0
+offset_bottom = 328.0
+
+[node name="WarehouseHead" type="ColorRect" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/WarehouseStickman"]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 56.0
+color = Color(0.701961, 0.905882, 0.47451, 1)
+
+[node name="WarehouseBody" type="ColorRect" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/WarehouseStickman"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 58.0
+offset_right = 72.0
+offset_bottom = 152.0
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="WarehouseArmLeft" type="ColorRect" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/WarehouseStickman"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 82.0
+offset_right = 68.0
+offset_bottom = 90.0
+rotation = 0.45
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="WarehouseArmRight" type="ColorRect" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/WarehouseStickman"]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 82.0
+offset_right = 116.0
+offset_bottom = 90.0
+rotation = -0.45
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="WarehouseLegLeft" type="ColorRect" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/WarehouseStickman"]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 152.0
+offset_right = 50.0
+offset_bottom = 232.0
+rotation = 0.35
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="WarehouseLegRight" type="ColorRect" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/WarehouseStickman"]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 152.0
+offset_right = 94.0
+offset_bottom = 232.0
+rotation = -0.35
+color = Color(0.933333, 0.976471, 0.984314, 1)
+
+[node name="AccessorySlot" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 334.0
+offset_top = 78.0
+offset_right = 478.0
+offset_bottom = 150.0
+
+[node name="AccessoryLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/AccessorySlot"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 0
+clip_text = false
+theme_override_font_sizes/font_size = 20
+text = "饰品"
+
+[node name="BackpackSlot" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 334.0
+offset_top = 178.0
+offset_right = 478.0
+offset_bottom = 330.0
+
+[node name="BackpackLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/BackpackSlot"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 0
+clip_text = false
+theme_override_font_sizes/font_size = 22
+text = "背包"
+
+[node name="WeaponSlot" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 364.0
+offset_right = 302.0
+offset_bottom = 452.0
+
+[node name="WeaponLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/WeaponSlot"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 0
+clip_text = false
+theme_override_font_sizes/font_size = 24
+text = "武器"
+
+[node name="SafeSlot" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer"]
+layout_mode = 0
+offset_left = 334.0
+offset_top = 364.0
+offset_right = 478.0
+offset_bottom = 452.0
+
+[node name="SafeLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/EquipmentPanel/EquipmentMargin/EquipmentLayer/SafeSlot"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 0
+clip_text = false
+theme_override_font_sizes/font_size = 22
+text = "保险"
+
+[node name="StoragePanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StorageMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/StoragePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="StorageVBox" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/WarehousePage/StoragePanel/StorageMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="StorageTitle" type="Label" parent="PageLayer/PageMargin/PageVBox/WarehousePage/StoragePanel/StorageMargin/StorageVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "仓库空间"
+
+[node name="StorageGrid" type="Control" parent="PageLayer/PageMargin/PageVBox/WarehousePage/StoragePanel/StorageMargin/StorageVBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("3_warehouse")
+
+[node name="ShopPage" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="ShopCategoryPanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage"]
+layout_mode = 2
+custom_minimum_size = Vector2(260, 0)
+
+[node name="ShopCategoryMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopCategoryPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="ShopCategoryVBox" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopCategoryPanel/ShopCategoryMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ShopCategoryTitle" type="Label" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopCategoryPanel/ShopCategoryMargin/ShopCategoryVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "商品列表"
+
+[node name="ShopCategoryScroll" type="ScrollContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopCategoryPanel/ShopCategoryMargin/ShopCategoryVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ShopCategoryList" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopCategoryPanel/ShopCategoryMargin/ShopCategoryVBox/ShopCategoryScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="ShopGoodsPanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ShopGoodsMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopGoodsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="ShopGoodsScroll" type="ScrollContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopGoodsPanel/ShopGoodsMargin"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="ShopGoodsGrid" type="GridContainer" parent="PageLayer/PageMargin/PageVBox/ShopPage/ShopGoodsPanel/ShopGoodsMargin/ShopGoodsScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 3
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+
+[node name="CharacterPage" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="CharacterTop" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="CharacterPreviewPanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 500)
+
+[node name="CharacterPreviewMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="CharacterPreviewVBox" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CharacterPreviewName" type="Label" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin/CharacterPreviewVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "战士"
+
+[node name="CharacterPreviewBox" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin/CharacterPreviewVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 418)
+
+[node name="CharacterPreviewStage" type="Control" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin/CharacterPreviewVBox/CharacterPreviewBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CharacterPreviewGlow" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin/CharacterPreviewVBox/CharacterPreviewBox/CharacterPreviewStage"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 152.0
+offset_top = 274.0
+offset_right = 462.0
+offset_bottom = 336.0
+
+[node name="CharacterPreviewShadow" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin/CharacterPreviewVBox/CharacterPreviewBox/CharacterPreviewStage"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 190.0
+offset_top = 304.0
+offset_right = 424.0
+offset_bottom = 330.0
+
+[node name="CharacterPreviewSprite" type="TextureRect" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin/CharacterPreviewVBox/CharacterPreviewBox/CharacterPreviewStage"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 96.0
+offset_top = 8.0
+offset_right = 486.0
+offset_bottom = 332.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CharacterPreviewLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/CharacterPreviewPanel/CharacterPreviewMargin/CharacterPreviewVBox/CharacterPreviewBox"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 28
+text = "角色外观"
+
+[node name="SkillPanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 500)
+
+[node name="SkillMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="SkillVBox" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SkillTitle" type="Label" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "固有技能"
+
+[node name="ActiveSkillRow" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ActiveSkillIcon" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox/ActiveSkillRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(66, 66)
+
+[node name="ActiveSkillIconLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox/ActiveSkillRow/ActiveSkillIcon"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "主动"
+
+[node name="ActiveSkillText" type="Label" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox/ActiveSkillRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 3
+text = "主动技能介绍"
+
+[node name="PassiveSkillRow" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PassiveSkillIcon" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox/PassiveSkillRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(66, 66)
+
+[node name="PassiveSkillIconLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox/PassiveSkillRow/PassiveSkillIcon"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "被动"
+
+[node name="PassiveSkillText" type="Label" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterTop/SkillPanel/SkillMargin/SkillVBox/PassiveSkillRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 3
+text = "被动技能介绍"
+
+[node name="CharacterBottom" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 126)
+size_flags_vertical = 8
+alignment = 0
+theme_override_constants/separation = 12
+
+[node name="CharacterScroll" type="ScrollContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterBottom"]
+layout_mode = 2
+size_flags_horizontal = 0
+custom_minimum_size = Vector2(756, 126)
+horizontal_scroll_mode = 1
+vertical_scroll_mode = 0
+
+[node name="CharacterList" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterBottom/CharacterScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SelectCharacterButton" type="Button" parent="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterBottom"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(168, 56)
+size_flags_vertical = 8
+text = "选择"
+
+[node name="CollectionPage" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CollectionMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="CollectionLayout" type="HBoxContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="CollectionNavPanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout"]
+layout_mode = 2
+custom_minimum_size = Vector2(220, 0)
+
+[node name="CollectionNavMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout/CollectionNavPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="CollectionNavList" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout/CollectionNavPanel/CollectionNavMargin"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CollectionGalleryPanel" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CollectionGalleryMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout/CollectionGalleryPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="CollectionGalleryVBox" type="VBoxContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout/CollectionGalleryPanel/CollectionGalleryMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="CollectionGallerySummary" type="Label" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout/CollectionGalleryPanel/CollectionGalleryMargin/CollectionGalleryVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3
+text = "收藏图鉴"
+
+[node name="CollectionGalleryScroll" type="ScrollContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout/CollectionGalleryPanel/CollectionGalleryMargin/CollectionGalleryVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="CollectionGalleryGrid" type="GridContainer" parent="PageLayer/PageMargin/PageVBox/CollectionPage/CollectionMargin/CollectionLayout/CollectionGalleryPanel/CollectionGalleryMargin/CollectionGalleryVBox/CollectionGalleryScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 3
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+
+[node name="PlaceholderPage" type="PanelContainer" parent="PageLayer/PageMargin/PageVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PlaceholderMargin" type="MarginContainer" parent="PageLayer/PageMargin/PageVBox/PlaceholderPage"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="PlaceholderLabel" type="Label" parent="PageLayer/PageMargin/PageVBox/PlaceholderPage/PlaceholderMargin"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "功能暂未开发"
+
+[node name="BuyDialog" type="Window" parent="."]
+unique_name_in_owner = true
+title = "购买商品"
+initial_position = 1
+size = Vector2i(560, 390)
+visible = false
+
+[node name="BuyMargin" type="MarginContainer" parent="BuyDialog"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="BuyVBox" type="VBoxContainer" parent="BuyDialog/BuyMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="BuyItemName" type="Label" parent="BuyDialog/BuyMargin/BuyVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "商品名称"
+
+[node name="BuyItemPrice" type="Label" parent="BuyDialog/BuyMargin/BuyVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "价格：0"
+
+[node name="BuyItemDescription" type="Label" parent="BuyDialog/BuyMargin/BuyVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "商品介绍"
+
+[node name="BuyQuantityRow" type="HBoxContainer" parent="BuyDialog/BuyMargin/BuyVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BuyQuantityLabel" type="Label" parent="BuyDialog/BuyMargin/BuyVBox/BuyQuantityRow"]
+layout_mode = 2
+text = "选择数量"
+
+[node name="BuyQuantitySpin" type="SpinBox" parent="BuyDialog/BuyMargin/BuyVBox/BuyQuantityRow"]
+unique_name_in_owner = true
+layout_mode = 2
+min_value = 1.0
+max_value = 99.0
+value = 1.0
+
+[node name="BuyButtonRow" type="HBoxContainer" parent="BuyDialog/BuyMargin/BuyVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CloseBuyButton" type="Button" parent="BuyDialog/BuyMargin/BuyVBox/BuyButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "关闭"
+
+[node name="ConfirmBuyButton" type="Button" parent="BuyDialog/BuyMargin/BuyVBox/BuyButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "购买"
+
+[node name="ItemDialog" type="Window" parent="."]
+unique_name_in_owner = true
+title = "物品详情"
+initial_position = 1
+size = Vector2i(560, 596)
+visible = false
+
+[node name="ItemMargin" type="MarginContainer" parent="ItemDialog"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="ItemVBox" type="VBoxContainer" parent="ItemDialog/ItemMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ItemDetailName" type="Label" parent="ItemDialog/ItemMargin/ItemVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "物品名称"
+
+[node name="ItemDetailShowcase" type="TextureRect" parent="ItemDialog/ItemMargin/ItemVBox"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 162)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ItemDetailInfo" type="Label" parent="ItemDialog/ItemMargin/ItemVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "品质：白\n类别：杂物\n尺寸：1x1"
+
+[node name="ItemDetailPrice" type="Label" parent="ItemDialog/ItemMargin/ItemVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "出售可获得金币：0"
+
+[node name="ItemButtonRow" type="HBoxContainer" parent="ItemDialog/ItemMargin/ItemVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="EquipItemButton" type="Button" parent="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "穿戴"
+
+[node name="UnequipItemButton" type="Button" parent="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "卸下"
+
+[node name="CarryItemButton" type="Button" parent="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "带入背包"
+
+[node name="CollectItemButton" type="Button" parent="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "收藏"
+
+[node name="SellItemButton" type="Button" parent="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "出售"
+
+[node name="ItemDangerRow" type="HBoxContainer" parent="ItemDialog/ItemMargin/ItemVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="DiscardItemButton" type="Button" parent="ItemDialog/ItemMargin/ItemVBox/ItemDangerRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "丢弃"
+
+[connection signal="pressed" from="RootMargin/RootVBox/TopBar/QuitGameButton" to="." method="_on_quit_game_pressed"]
+[connection signal="pressed" from="PageLayer/PageMargin/PageVBox/PageHeader/BackToHubButton" to="." method="_on_back_to_hub_pressed"]
+[connection signal="pressed" from="PageLayer/PageMargin/PageVBox/SettingsPage/SettingsPageMargin/SettingsVBox/SaveProfileButton" to="." method="_on_save_profile_pressed"]
+[connection signal="pressed" from="PageLayer/PageMargin/PageVBox/CharacterPage/CharacterBottom/SelectCharacterButton" to="." method="_on_select_character_pressed"]
+[connection signal="pressed" from="BuyDialog/BuyMargin/BuyVBox/BuyButtonRow/CloseBuyButton" to="." method="_on_close_buy_pressed"]
+[connection signal="pressed" from="BuyDialog/BuyMargin/BuyVBox/BuyButtonRow/ConfirmBuyButton" to="." method="_on_confirm_buy_pressed"]
+[connection signal="pressed" from="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow/EquipItemButton" to="." method="_on_equip_item_pressed"]
+[connection signal="pressed" from="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow/UnequipItemButton" to="." method="_on_unequip_item_pressed"]
+[connection signal="pressed" from="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow/CarryItemButton" to="." method="_on_carry_item_pressed"]
+[connection signal="pressed" from="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow/CollectItemButton" to="." method="_on_collect_item_pressed"]
+[connection signal="pressed" from="ItemDialog/ItemMargin/ItemVBox/ItemButtonRow/SellItemButton" to="." method="_on_sell_item_pressed"]
+[connection signal="pressed" from="ItemDialog/ItemMargin/ItemVBox/ItemDangerRow/DiscardItemButton" to="." method="_on_discard_item_pressed"]

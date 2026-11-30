@@ -1,0 +1,26 @@
+[
+	{
+		"id": "none",
+		"name": "不携带特殊技能",
+		"description": "不选择额外特殊技能。",
+		"uses_per_battle": 0,
+		"cooldown": 0,
+		"effects": []
+	},
+	{
+		"id": "special_template_1",
+		"name": "特殊技能模板 1",
+		"description": "后续按文档填写具体效果。",
+		"uses_per_battle": 1,
+		"cooldown": 0,
+		"effects": []
+	},
+	{
+		"id": "special_template_2",
+		"name": "特殊技能模板 2",
+		"description": "后续按文档填写具体效果。",
+		"uses_per_battle": 1,
+		"cooldown": 1,
+		"effects": []
+	}
+]

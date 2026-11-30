@@ -1,0 +1,80 @@
+{
+	"default": {
+		"search_count_min": 2,
+		"search_count_max": 4,
+		"search_roll_bonus": 0,
+		"enemy_reward_roll_bonus": 0,
+		"identify_time_by_quality": {
+			"白": 0.4,
+			"绿": 0.7,
+			"蓝": 1.0,
+			"紫": 1.4,
+			"金": 1.8,
+			"红": 2.3
+		}
+	},
+	"黄河地下陵寝": {
+		"凡陵": {
+			"search_count_min": 2,
+			"search_count_max": 4,
+			"search_roll_bonus": 0,
+			"enemy_reward_roll_bonus": 0
+		},
+		"秘陵": {
+			"search_count_min": 3,
+			"search_count_max": 5,
+			"search_roll_bonus": 12,
+			"enemy_reward_roll_bonus": 15
+		}
+	},
+	"秦岭龙脉皇陵": {
+		"凡陵": {
+			"search_count_min": 2,
+			"search_count_max": 4,
+			"search_roll_bonus": 4,
+			"enemy_reward_roll_bonus": 5
+		},
+		"秘陵": {
+			"search_count_min": 3,
+			"search_count_max": 5,
+			"search_roll_bonus": 14,
+			"enemy_reward_roll_bonus": 18
+		}
+	},
+	"苗疆蛊墓": {
+		"秘陵": {
+			"search_count_min": 3,
+			"search_count_max": 5,
+			"search_roll_bonus": 18,
+			"enemy_reward_roll_bonus": 22
+		},
+		"天陵": {
+			"search_count_min": 4,
+			"search_count_max": 6,
+			"search_roll_bonus": 28,
+			"enemy_reward_roll_bonus": 32
+		}
+	},
+	"沙漠楼兰废陵": {
+		"秘陵": {
+			"search_count_min": 3,
+			"search_count_max": 5,
+			"search_roll_bonus": 20,
+			"enemy_reward_roll_bonus": 24
+		},
+		"天陵": {
+			"search_count_min": 4,
+			"search_count_max": 6,
+			"search_roll_bonus": 32,
+			"enemy_reward_roll_bonus": 36
+		}
+	},
+	"昆仑仙墟地宫": {
+		"天陵": {
+			"search_count_min": 4,
+			"search_count_max": 7,
+			"search_roll_bonus": 38,
+			"enemy_reward_roll_bonus": 42
+		}
+	}
+}

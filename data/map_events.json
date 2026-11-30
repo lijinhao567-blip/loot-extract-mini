@@ -1,0 +1,902 @@
+{
+	"default": [
+		{
+			"type": "loot",
+			"title": "散落陪葬箱",
+			"description": "墓道角落有一只半开的陪葬箱，也许能摸到古物。",
+			"position": [
+				456,
+				201
+			],
+			"loot_container": "陶瓮"
+		},
+		{
+			"type": "enemy",
+			"title": "守墓古尸",
+			"description": "阴冷脚步声从黑暗里传来，守墓者已经靠近。",
+			"position": [
+				462,
+				478
+			]
+		},
+		{
+			"type": "extract",
+			"title": "破阵出口",
+			"description": "撤离阵门短暂开启，确认安全后即可离开。",
+			"position": [
+				1047,
+				196
+			]
+		}
+	],
+	"黄河地下陵寝": {
+		"凡陵": [
+			{
+				"name": "EntrancePot",
+				"type": "loot",
+				"title": "入口陶瓮",
+				"description": "入口墓道旁倒着几只被河泥糊住的陶瓮，里面多是基础残件，风险很低。",
+				"position": [
+					245,
+					545
+				],
+				"loot_container": "陶瓮"
+			},
+			{
+				"name": "MudBag",
+				"type": "loot",
+				"title": "河泥布囊",
+				"description": "一只湿透的布囊压在碎砖下，摸起来不重，适合开局顺手搜索。",
+				"position": [
+					350,
+					462
+				],
+				"loot_container": "布囊"
+			},
+			{
+				"name": "WestEarBox",
+				"type": "loot",
+				"title": "西侧木匣",
+				"description": "西侧陪葬耳室里有一只腐朽木匣，可能藏着陶器、织物或少量古币。",
+				"position": [
+					390,
+					330
+				],
+				"loot_container": "木匣"
+			},
+			{
+				"name": "WetCorpseA",
+				"type": "enemy",
+				"title": "湿尸巡墓者",
+				"description": "墓道阴影里传来拖步声，一具湿尸挡住了通往祭祀小厅的路。",
+				"position": [
+					470,
+					500
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_wet_corpse_sprite.png",
+				"sprite_scale": 0.07,
+				"sprite_y": -54,
+				"patrol_speed": 52,
+				"chase_speed": 96,
+				"aggro_radius": 0,
+				"leash_radius": 180,
+				"patrol_points": [
+					[
+						390,
+						500
+					],
+					[
+						505,
+						500
+					],
+					[
+						575,
+						500
+					]
+				],
+				"enemy_profile": {
+					"name": "湿尸巡墓者",
+					"hp": 55,
+					"armor": 18,
+					"speed": 8,
+					"attack": 12
+				}
+			},
+			{
+				"name": "SacrificeVessel",
+				"type": "loot",
+				"title": "祭祀铜罐",
+				"description": "祭祀小厅中央摆着一只青锈铜罐，价值比普通陶瓮更高，但动静也更大。",
+				"position": [
+					625,
+					350
+				],
+				"loot_container": "铜罐"
+			},
+			{
+				"name": "JadeNiche",
+				"type": "loot",
+				"title": "东侧玉龛",
+				"description": "东侧玉龛嵌在潮湿石壁里，隐约能看到玉料和竹简的边角。",
+				"position": [
+					865,
+					335
+				],
+				"loot_container": "玉龛"
+			},
+			{
+				"name": "CoffinGuard",
+				"type": "enemy",
+				"title": "棺前守尸",
+				"description": "主墓前室的棺前守尸被惊动，继续深入前最好确认血量和背包空间。",
+				"position": [
+					870,
+					500
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_tomb_guardian_sprite.png",
+				"sprite_scale": 0.075,
+				"sprite_y": -58,
+				"elite": true,
+				"patrol_speed": 46,
+				"chase_speed": 110,
+				"aggro_radius": 125,
+				"leash_radius": 245,
+				"patrol_points": [
+					[
+						740,
+						500
+					],
+					[
+						875,
+						500
+					],
+					[
+						875,
+						455
+					]
+				],
+				"enemy_profile": {
+					"name": "棺前守尸",
+					"hp": 64,
+					"armor": 22,
+					"speed": 8,
+					"attack": 14
+				}
+			},
+			{
+				"name": "DragonJar",
+				"type": "loot",
+				"title": "龙纹罐",
+				"description": "主墓前室角落有一只龙纹罐，品相明显好于外层陪葬物，值得冒险一摸。",
+				"position": [
+					970,
+					440
+				],
+				"loot_container": "龙纹罐"
+			},
+			{
+				"name": "BackExtract",
+				"type": "extract",
+				"title": "入口回撤点",
+				"description": "沿入口墓道原路撤回，最安全，但通常意味着放弃主墓室收益。",
+				"position": [
+					165,
+					548
+				]
+			},
+			{
+				"name": "CanalExtract",
+				"type": "extract",
+				"title": "黄河暗渠",
+				"description": "暗渠水声渐近，这条撤离路线更远，但能带着收益从陵寝东侧离开。",
+				"position": [
+					1100,
+					560
+				]
+			}
+		],
+		"秘陵": [
+			{
+				"name": "EntrancePotSecret",
+				"type": "loot",
+				"title": "入口陶瓮群",
+				"description": "秘陵入口处堆着更多陶瓮，河泥尚未干透，仍以基础物资为主。",
+				"position": [
+					235,
+					545
+				],
+				"loot_container": "陶瓮"
+			},
+			{
+				"name": "BronzeBoxSecret",
+				"type": "loot",
+				"title": "甬道铁箱",
+				"description": "铁箱卡在塌陷甬道旁，外壳锈蚀但锁扣完整，可能藏着金属残件。",
+				"position": [
+					520,
+					525
+				],
+				"loot_container": "铁箱"
+			},
+			{
+				"name": "WetCorpseSecretA",
+				"type": "enemy",
+				"title": "湿尸巡墓者",
+				"description": "湿尸巡墓者守在塌陷甬道中段，绕行会浪费时间，硬闯则会惊动更深处的守墓者。",
+				"position": [
+					390,
+					420
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_wet_corpse_sprite.png",
+				"sprite_scale": 0.07,
+				"sprite_y": -54,
+				"patrol_speed": 52,
+				"chase_speed": 96,
+				"aggro_radius": 0,
+				"leash_radius": 180,
+				"patrol_points": [
+					[
+						350,
+						455
+					],
+					[
+						500,
+						455
+					]
+				],
+				"enemy_profile": {
+					"name": "湿尸巡墓者",
+					"hp": 55,
+					"armor": 18,
+					"speed": 8,
+					"attack": 12
+				}
+			},
+			{
+				"name": "SacrificeDingSecret",
+				"type": "loot",
+				"title": "祭祀青铜鼎",
+				"description": "祭祀小厅里摆着一尊小青铜鼎，周围残香未散，中高价值器物概率更高。",
+				"position": [
+					625,
+					350
+				],
+				"loot_container": "青铜鼎"
+			},
+			{
+				"name": "SecretBag",
+				"type": "loot",
+				"title": "棺前秘囊",
+				"description": "棺前石道的暗砖下藏着秘囊，通常是盗墓者或守墓人留下的高密度小件。",
+				"position": [
+					760,
+					512
+				],
+				"loot_container": "秘囊"
+			},
+			{
+				"name": "CoffinGuardSecret",
+				"type": "enemy",
+				"title": "棺前守尸",
+				"description": "棺前守尸在石道尽头徘徊，身上带着更厚的腐甲。",
+				"position": [
+					870,
+					500
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_tomb_guardian_sprite.png",
+				"sprite_scale": 0.075,
+				"sprite_y": -58,
+				"elite": true,
+				"patrol_speed": 46,
+				"chase_speed": 110,
+				"aggro_radius": 125,
+				"leash_radius": 245,
+				"patrol_points": [
+					[
+						740,
+						500
+					],
+					[
+						875,
+						500
+					],
+					[
+						875,
+						455
+					]
+				],
+				"enemy_profile": {
+					"name": "棺前守尸",
+					"hp": 64,
+					"armor": 22,
+					"speed": 8,
+					"attack": 14
+				}
+			},
+			{
+				"name": "GoldNicheSecret",
+				"type": "loot",
+				"title": "主墓金龛",
+				"description": "主墓室侧壁有一处金龛，龛门刻着黄河龙纹，是本图稳定高价值点。",
+				"position": [
+					965,
+					258
+				],
+				"loot_container": "金龛"
+			},
+			{
+				"name": "LordCoffinSecret",
+				"type": "loot",
+				"title": "陵主棺龛",
+				"description": "陵主棺椁内侧露出一线暗龛，必有重宝，但开启时会惊动整座主墓室。",
+				"position": [
+					1110,
+					238
+				],
+				"loot_container": "陵主棺龛"
+			},
+			{
+				"name": "LordGuardSecret",
+				"type": "enemy",
+				"title": "陵寝镇墓尸",
+				"description": "主墓室中央的镇墓尸缓缓起身，明显比外层湿尸更危险。",
+				"position": [
+					940,
+					330
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_tomb_guardian_sprite.png",
+				"sprite_scale": 0.078,
+				"sprite_y": -58,
+				"elite": true,
+				"patrol_speed": 48,
+				"chase_speed": 118,
+				"aggro_radius": 165,
+				"leash_radius": 285,
+				"patrol_points": [
+					[
+						910,
+						330
+					],
+					[
+						1010,
+						330
+					],
+					[
+						1100,
+						245
+					]
+				],
+				"enemy_profile": {
+					"name": "陵寝镇墓尸",
+					"hp": 76,
+					"armor": 28,
+					"speed": 10,
+					"attack": 17
+				}
+			},
+			{
+				"name": "BackExtractSecret",
+				"type": "extract",
+				"title": "入口回撤点",
+				"description": "沿入口墓道原路撤回，适合低收益保命撤离。",
+				"position": [
+					165,
+					548
+				]
+			},
+			{
+				"name": "CanalExtractSecret",
+				"type": "extract",
+				"title": "黄河暗渠",
+				"description": "主墓室东南侧的黄河暗渠可以撤离，但需要穿过棺前石道。",
+				"position": [
+					1100,
+					560
+				]
+			}
+		],
+		"default": [
+			{
+				"name": "EntrancePot",
+				"type": "loot",
+				"title": "入口陶瓮",
+				"description": "入口墓道旁倒着几只被河泥糊住的陶瓮，里面多是基础残件，风险很低。",
+				"position": [
+					245,
+					545
+				],
+				"loot_container": "陶瓮"
+			},
+			{
+				"name": "MudBag",
+				"type": "loot",
+				"title": "河泥布囊",
+				"description": "一只湿透的布囊压在碎砖下，摸起来不重，适合开局顺手搜索。",
+				"position": [
+					350,
+					462
+				],
+				"loot_container": "布囊"
+			},
+			{
+				"name": "WestEarBox",
+				"type": "loot",
+				"title": "西侧木匣",
+				"description": "西侧陪葬耳室里有一只腐朽木匣，可能藏着陶器、织物或少量古币。",
+				"position": [
+					390,
+					330
+				],
+				"loot_container": "木匣"
+			},
+			{
+				"name": "WetCorpseA",
+				"type": "enemy",
+				"title": "湿尸巡墓者",
+				"description": "墓道阴影里传来拖步声，一具湿尸挡住了通往祭祀小厅的路。",
+				"position": [
+					470,
+					500
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_wet_corpse_sprite.png",
+				"sprite_scale": 0.07,
+				"sprite_y": -54,
+				"patrol_speed": 52,
+				"chase_speed": 96,
+				"aggro_radius": 0,
+				"leash_radius": 180,
+				"patrol_points": [
+					[
+						390,
+						500
+					],
+					[
+						505,
+						500
+					],
+					[
+						575,
+						500
+					]
+				],
+				"enemy_profile": {
+					"name": "湿尸巡墓者",
+					"hp": 55,
+					"armor": 18,
+					"speed": 8,
+					"attack": 12
+				}
+			},
+			{
+				"name": "SacrificeVessel",
+				"type": "loot",
+				"title": "祭祀铜罐",
+				"description": "祭祀小厅中央摆着一只青锈铜罐，价值比普通陶瓮更高，但动静也更大。",
+				"position": [
+					625,
+					350
+				],
+				"loot_container": "铜罐"
+			},
+			{
+				"name": "JadeNiche",
+				"type": "loot",
+				"title": "东侧玉龛",
+				"description": "东侧玉龛嵌在潮湿石壁里，隐约能看到玉料和竹简的边角。",
+				"position": [
+					865,
+					335
+				],
+				"loot_container": "玉龛"
+			},
+			{
+				"name": "CoffinGuard",
+				"type": "enemy",
+				"title": "棺前守尸",
+				"description": "主墓前室的棺前守尸被惊动，继续深入前最好确认血量和背包空间。",
+				"position": [
+					870,
+					500
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_tomb_guardian_sprite.png",
+				"sprite_scale": 0.075,
+				"sprite_y": -58,
+				"elite": true,
+				"patrol_speed": 46,
+				"chase_speed": 110,
+				"aggro_radius": 125,
+				"leash_radius": 245,
+				"patrol_points": [
+					[
+						740,
+						500
+					],
+					[
+						875,
+						500
+					],
+					[
+						875,
+						455
+					]
+				],
+				"enemy_profile": {
+					"name": "棺前守尸",
+					"hp": 64,
+					"armor": 22,
+					"speed": 8,
+					"attack": 14
+				}
+			},
+			{
+				"name": "DragonJar",
+				"type": "loot",
+				"title": "龙纹罐",
+				"description": "主墓前室角落有一只龙纹罐，品相明显好于外层陪葬物，值得冒险一摸。",
+				"position": [
+					970,
+					440
+				],
+				"loot_container": "龙纹罐"
+			},
+			{
+				"name": "BackExtract",
+				"type": "extract",
+				"title": "入口回撤点",
+				"description": "沿入口墓道原路撤回，最安全，但通常意味着放弃主墓室收益。",
+				"position": [
+					165,
+					548
+				]
+			},
+			{
+				"name": "CanalExtract",
+				"type": "extract",
+				"title": "黄河暗渠",
+				"description": "暗渠水声渐近，这条撤离路线更远，但能带着收益从陵寝东侧离开。",
+				"position": [
+					1100,
+					560
+				]
+			}
+		],
+		"天陵": [
+			{
+				"name": "EntrancePotHeaven",
+				"type": "loot",
+				"title": "入口陶瓮群",
+				"description": "秘陵入口处堆着更多陶瓮，河泥尚未干透，仍以基础物资为主。",
+				"position": [
+					235,
+					545
+				],
+				"loot_container": "陶瓮"
+			},
+			{
+				"name": "BronzeBoxHeaven",
+				"type": "loot",
+				"title": "甬道铁箱",
+				"description": "铁箱卡在塌陷甬道旁，外壳锈蚀但锁扣完整，可能藏着金属残件。",
+				"position": [
+					520,
+					525
+				],
+				"loot_container": "铁箱"
+			},
+			{
+				"name": "WetCorpseSecretA",
+				"type": "enemy",
+				"title": "湿尸巡墓者",
+				"description": "湿尸巡墓者守在塌陷甬道中段，绕行会浪费时间，硬闯则会惊动更深处的守墓者。",
+				"position": [
+					390,
+					420
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_wet_corpse_sprite.png",
+				"sprite_scale": 0.07,
+				"sprite_y": -54,
+				"patrol_speed": 60,
+				"chase_speed": 96,
+				"aggro_radius": 0,
+				"leash_radius": 180,
+				"patrol_points": [
+					[
+						350,
+						455
+					],
+					[
+						500,
+						455
+					]
+				],
+				"enemy_profile": {
+					"name": "湿尸巡墓者",
+					"hp": 68,
+					"armor": 24,
+					"speed": 10,
+					"attack": 16
+				}
+			},
+			{
+				"name": "SacrificeDingHeaven",
+				"type": "loot",
+				"title": "祭祀青铜鼎",
+				"description": "祭祀小厅里摆着一尊小青铜鼎，周围残香未散，中高价值器物概率更高。",
+				"position": [
+					625,
+					350
+				],
+				"loot_container": "青铜鼎"
+			},
+			{
+				"name": "SecretBag",
+				"type": "loot",
+				"title": "棺前秘囊",
+				"description": "棺前石道的暗砖下藏着秘囊，通常是盗墓者或守墓人留下的高密度小件。",
+				"position": [
+					760,
+					512
+				],
+				"loot_container": "秘囊"
+			},
+			{
+				"name": "CoffinGuardHeaven",
+				"type": "enemy",
+				"title": "棺前守尸",
+				"description": "棺前守尸在石道尽头徘徊，身上带着更厚的腐甲。",
+				"position": [
+					870,
+					500
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_tomb_guardian_sprite.png",
+				"sprite_scale": 0.075,
+				"sprite_y": -58,
+				"elite": true,
+				"patrol_speed": 46,
+				"chase_speed": 124,
+				"aggro_radius": 150,
+				"leash_radius": 245,
+				"patrol_points": [
+					[
+						740,
+						500
+					],
+					[
+						875,
+						500
+					],
+					[
+						875,
+						455
+					]
+				],
+				"enemy_profile": {
+					"name": "棺前守尸",
+					"hp": 82,
+					"armor": 30,
+					"speed": 10,
+					"attack": 18
+				}
+			},
+			{
+				"name": "GoldNicheHeaven",
+				"type": "loot",
+				"title": "主墓金龛",
+				"description": "主墓室侧壁有一处金龛，龛门刻着黄河龙纹，是本图稳定高价值点。",
+				"position": [
+					965,
+					258
+				],
+				"loot_container": "金龛"
+			},
+			{
+				"name": "LordCoffinHeaven",
+				"type": "loot",
+				"title": "陵主棺龛",
+				"description": "陵主棺椁内侧露出一线暗龛，必有重宝，但开启时会惊动整座主墓室。",
+				"position": [
+					1110,
+					238
+				],
+				"loot_container": "陵主棺龛"
+			},
+			{
+				"name": "LordGuardHeaven",
+				"type": "enemy",
+				"title": "陵寝镇墓尸",
+				"description": "主墓室中央的镇墓尸缓缓起身，明显比外层湿尸更危险。",
+				"position": [
+					940,
+					330
+				],
+				"enemy_entity": true,
+				"sprite": "res://assets/characters/enemies/enemy_tomb_guardian_sprite.png",
+				"sprite_scale": 0.078,
+				"sprite_y": -58,
+				"elite": true,
+				"patrol_speed": 48,
+				"chase_speed": 132,
+				"aggro_radius": 190,
+				"leash_radius": 285,
+				"patrol_points": [
+					[
+						910,
+						330
+					],
+					[
+						1010,
+						330
+					],
+					[
+						1100,
+						245
+					]
+				],
+				"enemy_profile": {
+					"name": "陵寝镇墓尸",
+					"hp": 90,
+					"armor": 34,
+					"speed": 13,
+					"attack": 22
+				}
+			},
+			{
+				"name": "BackExtractHeaven",
+				"type": "extract",
+				"title": "入口回撤点",
+				"description": "沿入口墓道原路撤回，适合低收益保命撤离。",
+				"position": [
+					165,
+					548
+				]
+			},
+			{
+				"name": "CanalExtractHeaven",
+				"type": "extract",
+				"title": "黄河暗渠",
+				"description": "主墓室东南侧的黄河暗渠可以撤离，但需要穿过棺前石道。",
+				"position": [
+					1100,
+					560
+				]
+			}
+		]
+	},
+	"秦岭龙脉皇陵": {
+		"default": [
+			{
+				"type": "loot",
+				"title": "皇陵器物架",
+				"description": "器物架保存较好，可能藏着更完整的陪葬品。",
+				"position": [
+					390,
+					238
+				],
+				"loot_container": "青铜鼎"
+			},
+			{
+				"type": "enemy",
+				"title": "石俑守卫",
+				"description": "石俑关节发出摩擦声，挡住了你的去路。",
+				"position": [
+					650,
+					430
+				]
+			},
+			{
+				"type": "extract",
+				"title": "山脉裂隙",
+				"description": "裂隙通向山外，但停留太久会被封死。",
+				"position": [
+					1050,
+					520
+				]
+			}
+		]
+	},
+	"苗疆蛊墓": {
+		"default": [
+			{
+				"type": "loot",
+				"title": "蛊坛供箱",
+				"description": "供箱散发药草和腐木的气味，价值和风险都更高。",
+				"position": [
+					520,
+					176
+				],
+				"loot_container": "金龛"
+			},
+			{
+				"type": "enemy",
+				"title": "蛊尸守卫",
+				"description": "蛊虫在尸身缝隙间游动，对方已经锁定你。",
+				"position": [
+					628,
+					448
+				]
+			},
+			{
+				"type": "extract",
+				"title": "藤蔓暗道",
+				"description": "藤蔓后方露出撤离暗道，行动时间有限。",
+				"position": [
+					1070,
+					250
+				]
+			}
+		]
+	},
+	"沙漠楼兰废陵": {
+		"default": [
+			{
+				"type": "loot",
+				"title": "沙封宝匣",
+				"description": "宝匣半埋在流沙下，里面可能有保存完好的器物。",
+				"position": [
+					560,
+					210
+				],
+				"loot_container": "陵主棺龛"
+			},
+			{
+				"type": "enemy",
+				"title": "楼兰怨卫",
+				"description": "干枯甲胄里传来刀刃拖地声。",
+				"position": [
+					620,
+					455
+				]
+			},
+			{
+				"type": "extract",
+				"title": "风蚀裂门",
+				"description": "风沙短暂吹开裂门，错过就只能继续寻找机会。",
+				"position": [
+					1088,
+					516
+				]
+			}
+		]
+	},
+	"昆仑仙墟地宫": {
+		"default": [
+			{
+				"type": "loot",
+				"title": "仙墟玉匣",
+				"description": "玉匣泛着冷光，稀有陪葬物出现概率更高。",
+				"position": [
+					540,
+					190
+				],
+				"loot_container": "龙纹罐"
+			},
+			{
+				"type": "enemy",
+				"title": "昆仑机关傀儡",
+				"description": "机关核心亮起蓝光，一具傀儡开始复苏。",
+				"position": [
+					640,
+					440
+				]
+			},
+			{
+				"type": "extract",
+				"title": "天梯残阵",
+				"description": "残阵连接地宫外缘，撤离窗口极短。",
+				"position": [
+					1080,
+					500
+				]
+			}
+		]
+	}
+}
